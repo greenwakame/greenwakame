@@ -15,8 +15,11 @@ repository root is separate.
    `media.type: image`, `media.src`, and `media.alt`.
 4. Give the file a stable `slug`; it becomes `/works/<slug>/`. Set `featured:
    true` only for work that should be eligible for the Home feature.
-   Set `kind: website` or `kind: video` and add a short `description_ja` so the
-   type and destination are clear to Japanese readers.
+   Set `kind: website`, `kind: video`, or `kind: knowledge` and add a short
+   `description_ja` so the type and destination are clear to Japanese readers.
+   For a knowledge page that ships as a self-contained HTML file, put it at
+   `docs/knowledge/<slug>/index.html` without front matter so Jekyll copies it
+   as is, and point `site_url` at `/greenwakame/knowledge/<slug>/`.
    For a site with an associated film, set `site_url` and `related_video` to
    the site's URL and the film's Showcase work URL. A video hosted by another
    site can use `media.external: true` with its absolute MP4 URL.

@@ -20,7 +20,7 @@ layout: default
     </div>
     {% if page.site_url or page.related_video %}
     <div class="work-actions">
-      {% if page.site_url %}<a class="button button-primary" href="{{ page.site_url }}"><span>Visit site<small lang="ja">サイトを開く</small></span><span aria-hidden="true">↗</span></a>{% endif %}
+      {% if page.site_url %}<a class="button button-primary" href="{{ page.site_url }}">{% if page.kind == 'knowledge' %}<span>Open slides<small lang="ja">スライドを開く</small></span>{% else %}<span>Visit site<small lang="ja">サイトを開く</small></span>{% endif %}<span aria-hidden="true">↗</span></a>{% endif %}
       {% if page.related_video %}<a class="button button-outline" href="{{ page.related_video | relative_url }}"><span>Watch the film<small lang="ja">完成映像を見る</small></span><span aria-hidden="true">▶</span></a>{% endif %}
     </div>
     {% endif %}
@@ -35,7 +35,7 @@ layout: default
     </video>
   </div>
   {% elsif page.media.type == 'image' %}
-  <figure class="work-video-frame work-image-frame"><img src="{{ page.media.src | relative_url }}" alt="{{ page.media.alt | escape }}" width="1280" height="720"><figcaption lang="ja">サイトのプレビュー画像（静止画）</figcaption></figure>
+  <figure class="work-video-frame work-image-frame"><img src="{{ page.media.src | relative_url }}" alt="{{ page.media.alt | escape }}" width="1280" height="720"><figcaption lang="ja">{% if page.kind == 'knowledge' %}スライドの表紙（静止画）{% else %}サイトのプレビュー画像（静止画）{% endif %}</figcaption></figure>
   {% endif %}
 
   <div class="work-body-grid">
