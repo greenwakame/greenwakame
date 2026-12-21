@@ -14,6 +14,7 @@ tags:
   - Rust
   - ComfyUI
 thumbnail: /assets/works/mac-cleanup/poster.webp
+og_image: /assets/works/mac-cleanup/og.jpg
 thumbnail_alt: ファム・スールがノートパソコン越しに雪山の写真を差し出す、地獄のMac大そうじの表紙イラスト（AI生成）
 media:
   type: image
