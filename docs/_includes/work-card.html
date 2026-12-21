@@ -2,7 +2,7 @@
   <a class="work-card-link" href="{{ include.work.url | relative_url }}" aria-label="View {{ include.work.title | escape }}">
     <div class="work-card-image">
       <img src="{{ include.work.thumbnail | relative_url }}" alt="{{ include.work.thumbnail_alt | escape }}" width="1280" height="720" loading="lazy" decoding="async">
-      <span class="work-kind">{% if include.work.kind == 'video' %}VIDEO <span lang="ja">/ 動画</span>{% elsif include.work.kind == 'website' %}WEB SITE <span lang="ja">/ サイト</span>{% else %}PROJECT <span lang="ja">/ 作品</span>{% endif %}</span>
+      <span class="work-kind">{% if include.work.kind == 'video' %}VIDEO <span lang="ja">/ 動画</span>{% elsif include.work.kind == 'website' %}WEB SITE <span lang="ja">/ サイト</span>{% elsif include.work.kind == 'knowledge' %}KNOWLEDGE <span lang="ja">/ ナレッジ</span>{% else %}PROJECT <span lang="ja">/ 作品</span>{% endif %}</span>
       <span class="image-corner image-corner-top" aria-hidden="true"></span>
       <span class="image-corner image-corner-bottom" aria-hidden="true"></span>
       <span class="work-card-open" aria-hidden="true">VIEW FILE ↗</span>

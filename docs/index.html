@@ -21,7 +21,7 @@ description: Greenwakame Lab — a growing archive of AI, engineering, experimen
     {% if featured_work %}
     <a class="hero-preview" href="{{ featured_work.url | relative_url }}" aria-label="Open latest work: {{ featured_work.title | escape }}">
       <img src="{{ featured_work.thumbnail | relative_url }}" alt="{{ featured_work.thumbnail_alt | escape }}" width="1280" height="720" decoding="async">
-      <span>{% if featured_work.kind == 'website' %}WEB SITE <span lang="ja">/ サイト紹介</span>{% elsif featured_work.kind == 'video' %}VIDEO <span lang="ja">/ 動画作品</span>{% else %}LATEST DROP{% endif %}<b aria-hidden="true">↗</b></span>
+      <span>{% if featured_work.kind == 'website' %}WEB SITE <span lang="ja">/ サイト紹介</span>{% elsif featured_work.kind == 'video' %}VIDEO <span lang="ja">/ 動画作品</span>{% elsif featured_work.kind == 'knowledge' %}KNOWLEDGE <span lang="ja">/ ナレッジ</span>{% else %}LATEST DROP{% endif %}<b aria-hidden="true">↗</b></span>
     </a>
     {% endif %}
     <div class="panel-bottom">
@@ -41,7 +41,7 @@ description: Greenwakame Lab — a growing archive of AI, engineering, experimen
   <a class="featured-card" href="{{ featured_work.url | relative_url }}" aria-label="View {{ featured_work.title | escape }}">
     <div class="featured-image">
       <img src="{{ featured_work.thumbnail | relative_url }}" alt="{{ featured_work.thumbnail_alt | escape }}" width="1280" height="720" decoding="async">
-      <span class="featured-image-label">{% if featured_work.kind == 'website' %}WEB SITE <span lang="ja">/ サイト</span>{% elsif featured_work.kind == 'video' %}VIDEO <span lang="ja">/ 動画</span>{% else %}FEATURED / 001{% endif %}</span>
+      <span class="featured-image-label">{% if featured_work.kind == 'website' %}WEB SITE <span lang="ja">/ サイト</span>{% elsif featured_work.kind == 'video' %}VIDEO <span lang="ja">/ 動画</span>{% elsif featured_work.kind == 'knowledge' %}KNOWLEDGE <span lang="ja">/ ナレッジ</span>{% else %}FEATURED / 001{% endif %}</span>
       {% if featured_work.media.type == 'video' %}<span class="play-glyph" aria-hidden="true">▶</span>{% endif %}
     </div>
     <div class="featured-content">
