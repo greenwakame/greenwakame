@@ -10,6 +10,8 @@ repository root is separate.
    `hyperframes-profile-pv.md`, then write the short project story below it.
 2. Add a 16:9 poster to `docs/assets/works/<slug>/`. Set `thumbnail` and
    `thumbnail_alt` in the work file. An optimized JPEG or WebP is suitable.
+   For link previews, optionally set `og_image` to a 1200×630 JPEG or PNG;
+   otherwise the thumbnail is used.
 3. If the work has a video, put the MP4 alongside the poster and set
    `media.type: video` and `media.src`. For an image-led work, use
    `media.type: image`, `media.src`, and `media.alt`.
