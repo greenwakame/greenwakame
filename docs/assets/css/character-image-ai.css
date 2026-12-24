@@ -1,0 +1,94 @@
+/* case study: character art, code versus an image model. Colours come from site.css. */
+.cia { padding-top: 2rem; padding-bottom: 7rem; line-break: strict; word-break: auto-phrase; }
+.cia :is(h1, h2, h3) { font-feature-settings: "palt"; text-wrap: balance; }
+.cia-head { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(1.8rem, 4vw, 4rem); align-items: center; padding-top: clamp(2rem, 4vw, 3.6rem); }
+.cia-head h1 { margin: 0 0 1.4rem; font-size: clamp(2.5rem, 4.5vw, 4.5rem); line-height: 1.2; letter-spacing: -.02em; }
+.cia-head h1 span { color: var(--green); }
+.cia p, .cia li, .cia td, .cia dd { color: #c6d7d0; font-size: 1.04rem; line-height: 1.9; }
+.cia p { max-width: 44em; margin: 0 0 1.1em; }
+.cia strong { color: var(--text); }
+.cia a:not(.button) { color: var(--green); border-bottom: 1px solid var(--line-bright); }
+.cia a:not(.button):hover { color: var(--text); border-color: var(--text); }
+.cia .breadcrumbs a { border: 0; color: inherit; }
+.cia-date { color: var(--muted) !important; font-size: .88rem !important; }
+.cia section { margin-top: clamp(4.5rem, 8vw, 7.5rem); }
+.cia h2 { margin: 0 0 1.1rem; font-size: clamp(1.7rem, 2.9vw, 2.7rem); line-height: 1.35; letter-spacing: -.01em; }
+.cia h3 { margin: 0; font-size: 1.12rem; line-height: 1.5; }
+
+/* one scene, two ways of drawing: drag the line */
+.cmp { --p: 73%; position: relative; aspect-ratio: 4 / 3; overflow: hidden; border: 1px solid var(--line-bright); background: #061113; }
+.cmp img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.cmp img + img { clip-path: inset(0 0 0 var(--p)); }
+.cmp::after { content: ""; position: absolute; top: 0; bottom: 0; left: var(--p); width: 3px; margin-left: -1px; background: var(--green); pointer-events: none; }
+.cmp i { position: absolute; top: 50%; left: var(--p); z-index: 1; display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; background: var(--green); color: #06150d; font: 700 1rem var(--font-mono); font-style: normal; transform: translate(-50%, -50%); pointer-events: none; }
+.cmp input { position: absolute; inset: 0; z-index: 2; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; touch-action: pan-y; }
+.cmp:focus-within { outline: 2px solid var(--green); outline-offset: 4px; }
+.cmp-say { position: absolute; top: 7%; left: 5%; margin: 0 !important; color: #fff !important; font-size: clamp(1rem, 2.1vw, 1.7rem) !important; font-weight: 700; text-shadow: 0 0 3px #000, 0 2px 3px #000; pointer-events: none; }
+.cmp-names { display: flex; justify-content: space-between; gap: 1rem; margin-top: .7rem; color: var(--muted); font-size: .92rem; }
+.cmp-names b { color: var(--text); }
+
+/* close-ups in pairs */
+.parts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.2rem, 2.4vw, 2.2rem); margin-top: 2.2rem; }
+.parts > div { min-width: 0; }
+.parts figure { position: relative; margin: 0 0 .5rem; }
+.parts img { width: 100%; height: auto; aspect-ratio: 4 / 3; }
+.parts figcaption { position: absolute; left: 0; bottom: 0; padding: .2rem .6rem; background: rgba(4, 14, 15, .9); color: var(--text); font-size: .82rem; font-weight: 600; }
+.parts figure + figure figcaption { background: var(--green); color: #06150d; }
+.parts h3 { margin-top: 1rem; }
+.parts p { margin: .35rem 0 0; font-size: .97rem; }
+.cia pre { max-width: 100%; margin: 2rem 0 .7rem; padding: 1.1rem 1.3rem; overflow-x: auto; border: 1px solid var(--line); background: var(--surface); color: #cdebdc; font: .86rem/1.75 var(--font-mono); }
+.cia .note { color: var(--muted); font-size: .92rem; }
+
+/* the eight versions */
+.cast { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.6rem 1.1rem; margin: 2.2rem 0 0; padding: 0; list-style: none; }
+.cast li { min-width: 0; }
+.cast .pic { display: grid; place-items: end center; aspect-ratio: 3 / 4; padding: 6% 6% 0; overflow: hidden; background: #c4cfd2; }
+.cast img { width: 100%; height: 100%; object-fit: contain; object-position: 50% 100%; }
+.cast h3 { margin-top: .85rem; }
+.cast p { margin: .25rem 0 0; font-size: .95rem; line-height: 1.75; }
+.cast .how { color: var(--muted); font-size: .85rem; }
+.cast .pick .pic { outline: 3px solid var(--green); background: #d3e4d9; }
+.cast .pick h3 { color: var(--green); }
+
+.faces { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; margin-top: 2rem; }
+.faces figure, .night figure { margin: 0; }
+.faces img, .night img { width: 100%; height: auto; background: #c4cfd2; }
+.faces figure:nth-child(3) img { background: #b98a7e; }
+.faces figure:nth-child(4) img { background: #a9584f; }
+.faces figcaption, .night figcaption { margin-top: .5rem; color: #c6d7d0; font-size: .92rem; line-height: 1.6; }
+.cia details { margin-top: 1.4rem; border: 1px solid var(--line); background: var(--surface); }
+.cia summary { padding: .9rem 1.2rem; color: var(--text); font-weight: 700; cursor: pointer; }
+.cia summary:hover { color: var(--green); }
+.cia details > :not(summary) { margin: 0 1.2rem 1.2rem; }
+.night figure { max-width: 320px; }
+.night img { background: #5a6680; }
+
+.cia table { width: 100%; margin-top: 1.6rem; border-collapse: collapse; }
+.cia :is(th, td) { padding: 1rem 1.2rem 1rem 0; border-top: 1px solid var(--line); text-align: left; vertical-align: top; }
+.cia tr:last-child :is(th, td) { border-bottom: 1px solid var(--line); }
+.cia th { width: 10.5em; color: var(--text); font-size: 1.04rem; line-height: 1.9; }
+.cia td { font-variant-numeric: tabular-nums; }
+.cia .prompt { padding: 0; border: 0; background: none; white-space: pre-wrap; overflow-wrap: anywhere; }
+.cia ol.next { max-width: 46em; margin: 1.4rem 0 0; padding-left: 1.6em; }
+.cia ol.next li { margin-bottom: 1rem; padding-left: .3em; }
+.cia ol.next li::marker { color: var(--green); font-weight: 700; }
+.cia-end { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 3.5rem); align-items: center; }
+.cia-end img { width: 100%; height: auto; border: 1px solid var(--line-bright); }
+.cia-end .button { margin-top: .6rem; }
+.cia-credit { margin-top: 5rem; padding-top: 1.4rem; border-top: 1px solid var(--line); }
+.cia-credit p { max-width: 60em; color: var(--muted); font-size: .9rem; }
+
+@media (max-width: 860px) {
+  .cia-head, .cia-end { grid-template-columns: 1fr; }
+  .parts { grid-template-columns: 1fr; gap: 2.4rem; }
+  .parts > div { display: grid; grid-template-columns: 1fr 1fr; gap: 0 .6rem; }
+  .parts :is(h3, p) { grid-column: 1 / -1; }
+  .cast { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .faces { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 540px) {
+  .cia tr, .cia th, .cia td { display: block; width: auto; }
+  .cia th { padding-bottom: 0; }
+  .cia td { padding-top: .1rem; border-top: 0; }
+  .cia tr:last-child th { border-bottom: 0; }
+}

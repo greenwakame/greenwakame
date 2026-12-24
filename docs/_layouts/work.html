@@ -10,7 +10,7 @@ layout: default
 
   <header class="work-header">
     <div class="section-kicker"><span class="signal-dot" aria-hidden="true"></span> WORK FILE / {{ page.category | upcase | escape }}</div>
-    <h1>{{ page.title | escape }}</h1>
+    <h1{% if page.lang %} lang="{{ page.lang }}"{% endif %}>{{ page.title | escape }}</h1>
     <p class="work-lede">{{ page.description | escape }}</p>
     {% if page.description_ja %}<p class="work-lede-ja" lang="ja">{{ page.description_ja | escape }}</p>{% endif %}
     <div class="work-meta">
@@ -20,7 +20,7 @@ layout: default
     </div>
     {% if page.site_url or page.related_video %}
     <div class="work-actions">
-      {% if page.site_url %}<a class="button button-primary" href="{{ page.site_url }}">{% if page.kind == 'knowledge' %}<span>Open slides<small lang="ja">スライドを開く</small></span>{% else %}<span>Visit site<small lang="ja">サイトを開く</small></span>{% endif %}<span aria-hidden="true">↗</span></a>{% endif %}
+      {% if page.site_url %}<a class="button button-primary" href="{{ page.site_url }}">{% if page.kind == 'game' %}<span>Play<small lang="ja">ゲームで遊ぶ</small></span>{% elsif page.format == 'article' %}<span>Read the case<small lang="ja">事例を読む</small></span>{% elsif page.kind == 'knowledge' %}<span>Open slides<small lang="ja">スライドを開く</small></span>{% else %}<span>Visit site<small lang="ja">サイトを開く</small></span>{% endif %}<span aria-hidden="true">↗</span></a>{% endif %}
       {% if page.related_video %}<a class="button button-outline" href="{{ page.related_video | relative_url }}"><span>Watch the film<small lang="ja">完成映像を見る</small></span><span aria-hidden="true">▶</span></a>{% endif %}
     </div>
     {% endif %}
@@ -35,11 +35,11 @@ layout: default
     </video>
   </div>
   {% elsif page.media.type == 'image' %}
-  <figure class="work-video-frame work-image-frame"><img src="{{ page.media.src | relative_url }}" alt="{{ page.media.alt | escape }}" width="1280" height="720"><figcaption lang="ja">{% if page.kind == 'knowledge' %}スライドの表紙（静止画）{% else %}サイトのプレビュー画像（静止画）{% endif %}</figcaption></figure>
+  <figure class="work-video-frame work-image-frame"><img src="{{ page.media.src | relative_url }}" alt="{{ page.media.alt | escape }}" width="1280" height="720"><figcaption lang="ja">{% if page.kind == 'game' %}ゲームの紹介画像（静止画）{% elsif page.format == 'article' %}事例の表紙（静止画）{% elsif page.kind == 'knowledge' %}スライドの表紙（静止画）{% else %}サイトのプレビュー画像（静止画）{% endif %}</figcaption></figure>
   {% endif %}
 
   <div class="work-body-grid">
-    <div class="work-story prose">{{ content }}</div>
+    <div class="work-story prose"{% if page.lang %} lang="{{ page.lang }}"{% endif %}>{{ content }}</div>
     <aside class="work-sidebar" aria-label="Project information">
       <div class="sidebar-block">
         <span class="sidebar-label">CATEGORY</span>
