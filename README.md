@@ -1,134 +1,57 @@
 <p align="center">
-  <img src="./header.png" alt="greenwakame — AI-first Software Engineer with pug companion" width="100%" />
+<a name="cover"></a><a href="https://greenwakame.github.io/greenwakame/games/wakame/"><picture><source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="./assets/readme/phone-cover-still.webp" /><source media="(max-width: 600px)" srcset="./assets/readme/phone-cover.webp" /><source media="(prefers-reduced-motion: reduce)" srcset="./assets/readme/cover-still.webp" /><img src="./assets/readme/cover.webp" alt="greenwakame。AIと作る、ゲームと映像と記録。最新作はサウンドノベル「わかめの揺れる頃に」。夕焼けの村に、浴衣姿の記録係アイが立っている。「できました」を、確かめる。" width="100%" align="top" /></picture></a>
+<a href="#history"><picture><source media="(max-width: 600px)" srcset="./assets/readme/phone-menu1.webp" /><img src="./assets/readme/menu1.webp" alt="更新履歴" width="25%" align="top" /></picture></a><a href="#works"><picture><source media="(max-width: 600px)" srcset="./assets/readme/phone-menu2.webp" /><img src="./assets/readme/menu2.webp" alt="作品" width="25%" align="top" /></picture></a><a href="#about"><picture><source media="(max-width: 600px)" srcset="./assets/readme/phone-menu3.webp" /><img src="./assets/readme/menu3.webp" alt="管理人" width="25%" align="top" /></picture></a><a href="#links"><picture><source media="(max-width: 600px)" srcset="./assets/readme/phone-menu4.webp" /><img src="./assets/readme/menu4.webp" alt="リンク" width="25%" align="top" /></picture></a>
+<picture><source media="(max-width: 600px)" srcset="./assets/readme/phone-welcome.webp" /><img src="./assets/readme/welcome.webp" alt="ようこそ。ここはgreenwakameのページです。この先のゲームは、音が鳴り、怖い絵が出ます。苦手な方は、ここで引き返してください。" width="100%" align="top" /></picture>
+<a href="https://greenwakame.github.io/greenwakame/games/wakame/"><picture><source media="(max-width: 600px)" srcset="./assets/readme/phone-gate1.webp" /><img src="./assets/readme/gate1.webp" alt="ENTER ゲームをはじめる" width="50%" align="top" /></picture></a><a href="https://greenwakame.github.io/greenwakame/works/"><picture><source media="(max-width: 600px)" srcset="./assets/readme/phone-gate2.webp" /><img src="./assets/readme/gate2.webp" alt="引き返す 作品の一覧を見る" width="50%" align="top" /></picture></a>
+<picture><source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="./assets/readme/phone-count-still.webp" /><source media="(max-width: 600px)" srcset="./assets/readme/phone-count.webp" /><source media="(prefers-reduced-motion: reduce)" srcset="./assets/readme/count-still.webp" /><img src="./assets/readme/count.webp" alt="現在の閲覧者数 1人" width="100%" align="top" /></picture>
+<picture><source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="./assets/readme/phone-line1-still.webp" /><source media="(max-width: 600px)" srcset="./assets/readme/phone-line1.webp" /><source media="(prefers-reduced-motion: reduce)" srcset="./assets/readme/line1-still.webp" /><img src="./assets/readme/line1.webp" alt="" width="100%" align="top" /></picture>
+<a name="history"></a><picture><source media="(max-width: 600px)" srcset="./assets/readme/phone-history.webp" /><img src="./assets/readme/history.webp" alt="更新履歴" width="100%" align="top" /></picture>
+<a href="https://greenwakame.github.io/greenwakame/games/wakame/"><picture><source media="(max-width: 600px)" srcset="./assets/readme/phone-history1.webp" /><img src="./assets/readme/history1.webp" alt="2026/12/25 サウンドノベル「わかめの揺れる頃に」を公開しました" width="100%" align="top" /></picture></a>
+<a href="https://greenwakame.github.io/greenwakame/knowledge/character-image-ai/"><picture><source media="(max-width: 600px)" srcset="./assets/readme/phone-history2.webp" /><img src="./assets/readme/history2.webp" alt="2026/12/25 事例「立ち絵は、画像生成AIへ。」を公開しました" width="100%" align="top" /></picture></a>
+<a href="https://greenwakame.github.io/greenwakame/works/mac-cleanup/"><picture><source media="(max-width: 600px)" srcset="./assets/readme/phone-history3.webp" /><img src="./assets/readme/history3.webp" alt="2026/12/21 「地獄のMac大そうじ」を公開しました" width="100%" align="top" /></picture></a>
+<a href="https://greenwakame.github.io/greenwakame-playground/"><picture><source media="(max-width: 600px)" srcset="./assets/readme/phone-history4.webp" /><img src="./assets/readme/history4.webp" alt="2026/10/12 Greenwakame Playgroundを追加しました" width="100%" align="top" /></picture></a>
+<a name="works"></a><picture><source media="(max-width: 600px)" srcset="./assets/readme/phone-works.webp" /><img src="./assets/readme/works.webp" alt="作品" width="100%" align="top" /></picture>
+<a href="https://greenwakame.github.io/greenwakame/knowledge/character-image-ai/"><picture><source media="(max-width: 600px)" srcset="./assets/readme/phone-works1.webp" /><img src="./assets/readme/works1.webp" alt="立ち絵は、画像生成AIへ。 ゲームの人物を、コードと画像生成AIで描き比べた記録" width="100%" align="top" /></picture></a>
+<a href="https://greenwakame.github.io/ai-first-rebuild-lab/"><picture><source media="(max-width: 600px)" srcset="./assets/readme/phone-works2.webp" /><img src="./assets/readme/works2.webp" alt="AI-first Rebuild Lab 古い業務システムを、AIと一から建て直す" width="100%" align="top" /></picture></a>
+<a href="https://greenwakame.github.io/hyperframes-lab/"><picture><source media="(max-width: 600px)" srcset="./assets/readme/phone-works3.webp" /><img src="./assets/readme/works3.webp" alt="HyperFrames Lab AIと作った映像と、その作り方の記録" width="100%" align="top" /></picture></a>
+<a href="https://greenwakame.github.io/greenwakame-playground/"><picture><source media="(max-width: 600px)" srcset="./assets/readme/phone-works4.webp" /><img src="./assets/readme/works4.webp" alt="Greenwakame Playground 深夜の東棟を、三部屋だけ見回るゲーム" width="100%" align="top" /></picture></a>
+<a href="https://greenwakame.github.io/greenwakame/works/mac-cleanup/"><picture><source media="(max-width: 600px)" srcset="./assets/readme/phone-works5.webp" /><img src="./assets/readme/works5.webp" alt="地獄のMac大そうじ 空き容量を取り戻すまでの、三日間の実話" width="100%" align="top" /></picture></a>
+<picture><source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="./assets/readme/phone-line2-still.webp" /><source media="(max-width: 600px)" srcset="./assets/readme/phone-line2.webp" /><source media="(prefers-reduced-motion: reduce)" srcset="./assets/readme/line2-still.webp" /><img src="./assets/readme/line2.webp" alt="わかめの列の右端に、小さなアイが立っている" width="100%" align="top" /></picture>
+<a name="about"></a><picture><source media="(max-width: 600px)" srcset="./assets/readme/phone-about.webp" /><img src="./assets/readme/about.webp" alt="管理人" width="100%" align="top" /></picture>
+<picture><source media="(max-width: 600px)" srcset="./assets/readme/phone-about1.webp" /><img src="./assets/readme/about1.webp" alt="名前：greenwakame。していること：AIの「できました」を、動かして確かめる開発。作り方：Issueと設計は人、実装はAI、レビューと動作確認とマージは人。使うもの：TypeScript、Next.js、Java、Rust、Cloudflare、Supabase、Vercel。好きなもの：パグ。Hi, I'm greenwakame, an AI-first software engineer. I build software with AI agents, and I never trust “done” until I've run it. ENTER opens a short horror sound novel about that, in Japanese." width="100%" align="top" /></picture>
+<a name="links"></a><a href="https://greenwakame.github.io/greenwakame/"><picture><source media="(max-width: 600px)" srcset="./assets/readme/phone-links1.webp" /><img src="./assets/readme/links1.webp" alt="作品集サイト" width="25%" align="top" /></picture></a><a href="https://zenn.dev/greenwakame"><picture><source media="(max-width: 600px)" srcset="./assets/readme/phone-links2.webp" /><img src="./assets/readme/links2.webp" alt="Zenn" width="25%" align="top" /></picture></a><a href="https://github.com/greenwakame?tab=repositories"><picture><source media="(max-width: 600px)" srcset="./assets/readme/phone-links3.webp" /><img src="./assets/readme/links3.webp" alt="リポジトリ" width="25%" align="top" /></picture></a><a href="#cover"><picture><source media="(max-width: 600px)" srcset="./assets/readme/phone-links4.webp" /><img src="./assets/readme/links4.webp" alt="一番上へ" width="25%" align="top" /></picture></a>
+<picture><source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="./assets/readme/phone-line3-still.webp" /><source media="(max-width: 600px)" srcset="./assets/readme/phone-line3.webp" /><source media="(prefers-reduced-motion: reduce)" srcset="./assets/readme/line3-still.webp" /><img src="./assets/readme/line3.webp" alt="わかめの列の中ほどに、小さなアイが立っている。さっきより近い" width="100%" align="top" /></picture>
+<a href="https://commons.wikimedia.org/wiki/File:Epic_Sunset._(Unsplash).jpg"><picture><source media="(max-width: 600px)" srcset="./assets/readme/phone-foot.webp" /><img src="./assets/readme/foot.webp" alt="物語はフィクション、人物はオリジナルです。絵は画像生成AI（Animagine XL 4.0）で描き、手を加えました。背景写真（加工して使用）：Epic Sunset by Andre Benz（CC0）。推奨環境：音の出る端末と、明るい部屋" width="100%" align="top" /></picture></a>
 </p>
 
-<p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=7CFC98&center=true&vCenter=true&width=720&lines=AI-first+Software+Engineer;Building+with+AI+Coding+Agents;Design+%E2%86%92+AI+%E2%86%92+Verify+%E2%86%92+PR;Usually+coding+with+a+pug+nearby"
-    alt="Typing SVG"
-  />
-</p>
-
-<p align="center">
-  <a href="https://github.com/greenwakame/ai-first-rebuild-lab">
-    <img src="https://img.shields.io/badge/Featured-AI--FIRST_REBUILD_LAB-1f6feb?style=for-the-badge" alt="AI-first Rebuild Lab" />
-  </a>
-  <img src="https://img.shields.io/badge/Companion-Pug-8b5cf6?style=for-the-badge" alt="Pug companion" />
-  <img src="https://img.shields.io/badge/Style-AI--first-22c55e?style=for-the-badge" alt="AI-first" />
-</p>
-
----
-
-## 🐾 About Me
-
-Hi, I'm **greenwakame**.
-
-I enjoy building software with an **AI-first development style**:
-AI agents help implement, while humans stay responsible for design, review, and verification.
-
-**Explore / 作品一覧を見る:** [ポートフォリオ・作品一覧](https://greenwakame.github.io/greenwakame/) · [HyperFrames Lab・映像と制作記録](https://greenwakame.github.io/hyperframes-lab/) · [20秒のプロフィール映像](https://greenwakame.github.io/hyperframes-lab/cases/greenwakame-profile-pv/#film-heading)
-
-- 🤖 AI coding agents
-- 🏗 Software architecture
-- 📝 ADR-driven development
-- 🔍 Human-in-the-loop verification
-- ⚡ Full-stack development
-- 🐶 Pugs
-
----
-
-## 🎮 Current Quest
-
-### 🚀 [AI-first Rebuild Lab](https://github.com/greenwakame/ai-first-rebuild-lab)
-
-Rebuilding a business system from scratch while experimenting with a practical
-**AI-agent + human verification** development workflow.
-
-<p>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Rust-CE422B?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-</p>
-
-**Project:** https://greenwakame.github.io/ai-first-rebuild-lab/
-
----
-
-## 🤖 How I Build
-
-<p align="center">
-  <img src="./assets/how-i-build.png" alt="How I Build — Issue to Pull Request" width="100%" />
-</p>
-
-> AI can write the code. Humans still own the decisions.
-
----
-
-## 🐶 Pug Status
-
-<p align="center">
-  <img src="./assets/pug-status.png" alt="Pug Status — Reviewer mode" width="100%" />
-</p>
-
-<p align="center">
-  <i>Build. Experiment. Review. Merge. Then give the pug a treat.</i>
-</p>
-
----
-
-## 🧰 Tech Stack
-
-<p align="center">
-  <img src="./assets/tech-stack-cloudflare.png" alt="Tech Stack — TypeScript, Next.js, Java, Rust, Cloudflare, Supabase, Vercel, GitHub, AI Agents, Architecture, ADR and Game Dev" width="100%" />
-</p>
-
----
-
-## 📊 Player Stats
-
-<p align="center">
-  <img src="./profile/stats.svg" height="165" alt="greenwakame GitHub stats" />
-  <img src="./profile/top-langs.svg" height="165" alt="greenwakame top languages" />
-</p>
-
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=greenwakame&theme=github-dark-blue&hide_border=true"
-    alt="greenwakame GitHub streak"
-  />
-</p>
-
----
-
-## 📈 Activity
-
-<p align="center">
-  <sub>Contribution activity — pug approved 🐶</sub>
-</p>
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/greenwakame/greenwakame/gh-pages/github-contribution-grid-snake-dark.svg"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/greenwakame/greenwakame/gh-pages/github-contribution-grid-snake.svg"
-    />
-    <img
-      alt="GitHub contribution snake"
-      src="https://raw.githubusercontent.com/greenwakame/greenwakame/gh-pages/github-contribution-grid-snake.svg"
-    />
-  </picture>
-</p>
-
----
-
-<p align="center">
-  <sub>🌿 greenwakame · 🤖 AI agents · 🐶 pug approved</sub>
-</p>
+<details>
+<summary>文字で読む / Read as text</summary>
+<p>この先のゲームは、音が鳴り、怖い絵が出ます。<br /><a href="https://greenwakame.github.io/greenwakame/games/wakame/">ゲームをはじめる</a>　／　<a href="https://greenwakame.github.io/greenwakame/works/">作品の一覧を見る</a></p>
+<h3>更新履歴</h3>
+<ul>
+<li>2026/12/25 サウンドノベル<a href="https://greenwakame.github.io/greenwakame/games/wakame/">「わかめの揺れる頃に」</a>を公開しました</li>
+<li>2026/12/25 事例<a href="https://greenwakame.github.io/greenwakame/knowledge/character-image-ai/">「立ち絵は、画像生成AIへ。」</a>を公開しました</li>
+<li>2026/12/21 <a href="https://greenwakame.github.io/greenwakame/works/mac-cleanup/">「地獄のMac大そうじ」</a>を公開しました</li>
+<li>2026/10/12 <a href="https://greenwakame.github.io/greenwakame-playground/">Greenwakame Playground</a>を追加しました</li>
+</ul>
+<h3>作品</h3>
+<ul>
+<li><a href="https://greenwakame.github.io/greenwakame/knowledge/character-image-ai/">立ち絵は、画像生成AIへ。</a><br />ゲームの人物を、コードと画像生成AIで描き比べた記録</li>
+<li><a href="https://greenwakame.github.io/ai-first-rebuild-lab/">AI-first Rebuild Lab</a><br />古い業務システムを、AIと一から建て直す</li>
+<li><a href="https://greenwakame.github.io/hyperframes-lab/">HyperFrames Lab</a><br />AIと作った映像と、その作り方の記録</li>
+<li><a href="https://greenwakame.github.io/greenwakame-playground/">Greenwakame Playground</a><br />深夜の東棟を、三部屋だけ見回るゲーム</li>
+<li><a href="https://greenwakame.github.io/greenwakame/works/mac-cleanup/">地獄のMac大そうじ</a><br />空き容量を取り戻すまでの、三日間の実話</li>
+</ul>
+<h3>管理人</h3>
+<ul>
+<li><b>名前</b>：greenwakame</li>
+<li><b>していること</b>：AIの「できました」を、動かして確かめる開発</li>
+<li><b>作り方</b>：Issueと設計は人、実装はAI、レビューと動作確認とマージは人</li>
+<li><b>使うもの</b>：TypeScript、Next.js、Java、Rust、Cloudflare、Supabase、Vercel</li>
+<li><b>好きなもの</b>：パグ</li>
+</ul>
+<p>Hi, I'm greenwakame, an AI-first software engineer. I build software with AI agents, and I never trust “done” until I've run it. ENTER opens a short horror sound novel about that, in Japanese.</p>
+<h3>リンク</h3>
+<p><a href="https://greenwakame.github.io/greenwakame/">作品集サイト</a>　／　<a href="https://zenn.dev/greenwakame">Zenn</a>　／　<a href="https://github.com/greenwakame?tab=repositories">リポジトリ</a></p>
+<p><sub>物語はフィクション、人物はオリジナルです。絵は画像生成AI（Animagine XL 4.0）で描き、手を加えました。<br />背景写真（加工して使用）：<a href="https://commons.wikimedia.org/wiki/File:Epic_Sunset._(Unsplash).jpg">Epic Sunset</a> by Andre Benz（CC0）</sub></p>
+</details>
