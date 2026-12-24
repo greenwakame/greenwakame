@@ -1,0 +1,64 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><title>page to be sliced</title>
+<!-- the whole README as one old web page, 846px (PC) or 360px (phone) wide. build.py photographs it and cuts it at every data-s -->
+<style>
+*{box-sizing:border-box}html{-webkit-font-smoothing:none;font-smooth:never}
+body{margin:0;width:846px;font:16px/1.6 "Hiragino Kaku Gothic ProN",sans-serif;color:#1a211c;--t:37.0125px;
+ background:#10231d url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%231d3c31' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M14 26c-6-6 6-9 0-15s6-7 1-10M20 26c-5-5 5-8 0-13'/%3E%3Cpath d='M42 54c-6-6 6-9 0-15s6-7 1-10M48 54c-5-5 5-8 0-13'/%3E%3C/g%3E%3C/svg%3E") 0 0/var(--t) var(--t)}
+img{display:block}#cover{width:100%}
+.w{padding:0 46px}
+/* menu and link buttons: one quarter of the page each */
+.q{display:flex;padding-bottom:18px}.q>div{width:25%;padding:0 5px}.q>div:first-child{padding-left:46px}.q>div:last-child{padding-right:46px}
+.k{height:38px;display:grid;place-items:center;background:#c8d6c6;border:3px outset #eef6ea;color:#0a3a26;font-weight:700;white-space:nowrap}
+.lk .k{background:#2b2f45;border-color:#8f96bd;color:#dfe4ff}
+/* framed boxes: morning, dusk, night */
+.box{border:4px ridge var(--e);background:var(--b);color:var(--f);padding:0 12px}
+.box.t{border-bottom:0}.box.m{border-top:0;border-bottom:0}.box.e{border-top:0}
+.asa{--b:#f4f6e4;--e:#b9cfa9;--f:#1a211c;--h1:#2f7d5b;--h2:#a9d8b4;--l:#0000d0;--c:#fffff4;--g:#a9b79b}
+.yu{--b:#f3cf9f;--e:#d98a5c;--f:#2c120c;--h1:#8e1b1b;--h2:#ee8a4e;--l:#8a0f12;--c:#fbe2bd;--g:#c0804f}
+.yoru{--b:#10121c;--e:#565d86;--f:#eceffb;--h1:#1c2050;--h2:#5a63a8;--l:#a9bcff;--c:#191c2b;--g:#4a5078}
+.h{margin:12px 0 0;padding:5px 12px;background:linear-gradient(90deg,var(--h1),var(--h2));border:2px outset var(--h2);color:#fff;font-size:18px;font-weight:700;letter-spacing:.12em}
+.r{display:flex;border:1px solid var(--g);border-top:0;background:var(--c)}.r.f{border-top:1px solid var(--g);margin-top:10px}
+.r>*{padding:7px 12px}.r>:first-child{border-right:1px solid var(--g);flex:none}.r>:last-child{flex:1;min-width:0}
+.gap{height:12px}
+u{color:var(--l);text-underline-offset:3px}
+.new{display:inline-block;width:44px;height:18px;margin-right:7px;vertical-align:-3px}
+.note{background:#000;border:3px double #9ed8b8;color:#f2fff7;text-align:center;padding:14px 12px}
+.note b{color:#ff8a80}
+.g{display:flex;padding:18px 0}.g>div{width:50%;display:flex}.g>div:first-child{justify-content:flex-end;padding-right:9px}.g>div:last-child{padding-left:9px}.g img{width:240px;height:70px}
+.cnt{display:flex;justify-content:center;align-items:center;gap:12px;background:#000;border:2px inset #5b6f66;color:#dff3e8;padding:7px 10px}.cnt img{width:92px;height:34px}
+.ln{height:84px}.d{width:8.5em;font-weight:700}
+.wk{align-items:center}.wk>:first-child{width:224px}.wk img{width:200px;height:40px}
+.en{padding:12px 4px 14px;font-family:"Times New Roman",Times,serif;font-size:18px;line-height:1.45}
+.ft{background:#000;border:2px inset #5b6f66;color:#bfe3cf;text-align:center;font-size:14px;padding:10px}
+.pc{display:inline}.sp{display:none}
+body.phone{word-break:auto-phrase;width:360px;--t:25.2px;font-size:16px;line-height:1.5}
+.phone .w{padding:0 8px}.phone .q>div{padding:0 2px}.phone .q>div:first-child{padding-left:8px}.phone .q>div:last-child{padding-right:8px}.phone .q{padding-bottom:12px}
+.phone .k{height:40px;font-size:15px;border-width:2px;letter-spacing:-.02em}
+.phone .box{padding:0 6px}.phone .r>*{padding:7px 8px}.phone .g{padding:12px 0}.phone .g>div:first-child{padding-right:4px}.phone .g>div:last-child{padding-left:4px}.phone .g img{width:166px;height:48.4px}
+.phone .note{padding:12px 4px}.phone .cnt{gap:8px;padding:7px 4px}.phone .ln{height:76px}
+.phone .hs,.phone .hs>*,.phone .wk>*{display:block}.phone .hs>:first-child{border-right:0;border-bottom:1px dotted var(--g);padding-bottom:3px}
+.phone .wk{display:block}.phone .wk>:first-child{width:auto;border-right:0;padding-bottom:0}.phone .d{width:7.4em}
+.phone .pc{display:none}.phone .sp{display:inline}.phone .ft{font-size:14px;padding:8px 4px}.phone .en{font-size:17px}
+</style>
+<body><script src="content.js"></script><script>
+const q=new URLSearchParams(location.search),ph=q.get('w')==='phone';if(ph)document.body.className='phone';
+const I=q.get('parts'),B='<br class="sp">',NEW=`<img class="new" data-hi src="${I}new.webp">`;
+const hist=CONTENT.history.map(h=>[h.date,(h.new?NEW:'')+`${h.kind}<u>${h.title}</u>${h.end}`]),works=CONTENT.works.map(w=>[w.banner,w.text]),about=CONTENT.about,EN=CONTENT.english.replace(/[“”]/g,'"');
+// a box cut into slices: head, rows, and the end glued to the last row
+const box=(c,id,t,rows)=>`<div class="w" data-s="${id}" ${id==='works'?'style="padding-top:26px"':''}><div class="box t ${c}" data-lo><div class="h">■ ${t}</div><div style="height:10px"></div></div></div>`+rows.map((r,i)=>`<div class="w" data-s="${id}${i+1}"><div class="box ${i<rows.length-1?'m':'e'} ${c}" data-lo>${r}${i<rows.length-1?'':'<div class="gap"></div>'}</div></div>`).join('');
+const top1=(s,i)=>i?s:s.replace('class="r','style="border-top:1px solid var(--g)" class="r');
+document.body.insertAdjacentHTML('beforeend',`<div data-s="cover"><img id="cover" data-hi src="${q.get('cover')}"></div>
+<div class="q" data-s="menu" data-x="4">${['更新履歴','作品','管理人','リンク'].map(t=>`<div><div class="k" data-lo>${t}</div></div>`).join('')}</div>
+<div class="w" data-s="welcome"><div class="note" data-lo>ようこそ。${B}ここは greenwakame のページです。<br>この先のゲームは、${B}<b>音が鳴り、怖い絵が出ます。</b><br>苦手な方は、ここで引き返してください。</div></div>
+<div class="g" data-s="gate" data-x="2"><div><img data-hi src="${I}enter.webp"></div><div><img data-hi src="${I}back.webp"></div></div>
+<div class="w" data-s="count"><div class="cnt" data-lo><span>現在の閲覧者数</span><img id="cnt" data-hi src="${I}count-still.webp"><span>人</span></div></div>
+<div class="ln" data-s="line1"></div>`
++box('asa','history','更新履歴',hist.map(([d,t],i)=>top1(`<div class="r hs"><span>${d}</span><span>${t}</span></div>`,i)))
++box('yu','works','作品',works.map(([b,t],i)=>top1(`<div class="r wk"><span><img data-hi src="${I}b-${b}.webp"></span><span>${t}</span></div>`,i)))
++`<div class="ln" data-s="line2"></div>`
++box('yoru','about','管理人',[about.map(([a,b],i)=>top1(`<div class="r"><span class="d">${a}</span><span>${b}</span></div>`,i)).join('')+`<div class="en">${EN}</div>`])
++`<div class="q lk" style="padding-top:26px" data-s="links" data-x="4">${[ph?'作品集':'作品集サイト','Zenn',ph?'GitHub':'リポジトリ',ph?'▲TOP':'▲一番上へ'].map(t=>`<div><div class="k" data-lo>${t}</div></div>`).join('')}</div>`
++`<div class="ln" data-s="line3"></div>`
++`<div class="w" data-s="foot"><div class="ft" data-lo>物語はフィクション、${B}人物はオリジナルです。<br>絵は画像生成AI（Animagine XL 4.0）で${B}描き、手を加えました。<br>背景写真（加工して使用）：${B}Epic Sunset by Andre Benz（CC0）<br>推奨環境：音の出る端末と、明るい部屋</div><div style="height:20px"></div></div><div data-s="end"></div>`);
+onload=()=>{const R=e=>{const r=e.getBoundingClientRect();return [r.left,r.top,r.width,r.height]};console.log('RECTS '+JSON.stringify({s:[...document.querySelectorAll('[data-s]')].map(e=>[e.dataset.s,+(e.dataset.x||1),Math.round(e.getBoundingClientRect().top)]),lo:[...document.querySelectorAll('[data-lo]')].map(R),hi:[...document.querySelectorAll('[data-hi]')].map(R),cover:R(document.getElementById('cover')),cnt:R(document.getElementById('cnt')),h:document.body.offsetHeight}).replace(/"/g,'~'))};
+</script></html>
