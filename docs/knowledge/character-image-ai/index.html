@@ -1,0 +1,148 @@
+---
+layout: default
+title: 立ち絵は、画像生成AIへ。
+description: 同じ役の人物を、コードと画像生成AIの両方で描いた記録。採用しなかった絵、設定、かかった時間、コードが役に立ったところまで残しています。
+og_image: /assets/works/character-image-ai/og.jpg
+---
+{% assign a = '/assets/works/character-image-ai/' | relative_url %}
+<link rel="stylesheet" href="{{ '/assets/css/character-image-ai.css' | relative_url }}">
+<article class="cia page-wrap" lang="ja">
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <a href="{{ '/' | relative_url }}">Home</a><span aria-hidden="true">/</span>
+    <a href="{{ '/works/' | relative_url }}">Works</a><span aria-hidden="true">/</span>
+    <a href="{{ '/works/character-image-ai/' | relative_url }}">紹介</a><span aria-hidden="true">/</span>
+    <span aria-current="page">事例</span>
+  </nav>
+
+  <header class="cia-head">
+    <div>
+      <h1>立ち絵は、<br><span>画像生成AI</span>へ。</h1>
+      <p>ゲーム「わかめの揺れる頃に」には、村の記録係「アイ」が出てきます。最初はコードで描き、途中から画像生成AIに切り替えました。</p>
+      <p>人物の絵は、はっきり良くなりました。採用しなかった絵も含めて、その過程を残します。</p>
+      <p class="cia-date">制作日：2026年12月24日</p>
+    </div>
+    <div>
+      <div class="cmp" id="cmp">
+        <img src="{{ a }}scene-code.webp" width="1200" height="900" alt="夏の村の道に立つ、コードで描いたアイ。長い緑の髪に三つ編み、正面を向いて帳面を抱えている">
+        <img src="{{ a }}scene-ai.webp" width="1200" height="900" alt="同じ道に立つ、画像生成AIの絵を土台にしたアイ。浴衣姿で、下書きのような線で描かれている">
+        <p class="cmp-say">「絵、できました」</p>
+        <i aria-hidden="true">↔</i>
+        <input type="range" min="0" max="100" value="73" aria-label="コードの絵と画像生成AIの絵の境目を動かす">
+      </div>
+      <div class="cmp-names"><span>左：<b>コードだけ</b></span><span>右：<b>画像生成AIが土台</b></span></div>
+    </div>
+  </header>
+
+  <section>
+    <h2>コードの絵は、つなぐと人形になる</h2>
+    <p>コードで絵を描くときは、線が通る位置を数字で一つずつ決めます。目や本のような部品は形になりました。けれど、全身につなげると固く見えます。</p>
+    <div class="parts">
+      <div>
+        <figure><img src="{{ a }}part-hair-code.webp" width="640" height="480" loading="lazy" alt="コードの髪の拡大。同じ形の束が等間隔に並んでいる"><figcaption>コード</figcaption></figure>
+        <figure><img src="{{ a }}part-hair-ai.webp" width="640" height="480" loading="lazy" alt="画像生成AIの髪の拡大。前髪の長さと向きが少しずつ違う"><figcaption>画像生成AI</figcaption></figure>
+        <h3>髪</h3>
+        <p>コードは、同じ形の束が並びます。画像生成AIは、前髪の長さも向きも少しずつ違います。</p>
+      </div>
+      <div>
+        <figure><img src="{{ a }}part-hand-code.webp" width="640" height="480" loading="lazy" alt="コードの手の拡大。指が丸い棒のように並んでいる"><figcaption>コード</figcaption></figure>
+        <figure><img src="{{ a }}part-hand-ai.webp" width="640" height="480" loading="lazy" alt="画像生成AIの手の拡大。軽く握った手が帳面の上にある"><figcaption>画像生成AI</figcaption></figure>
+        <h3>手</h3>
+        <p>コードの指は、丸い棒を並べた形です。帳面を持つ力が感じられません。</p>
+      </div>
+      <div>
+        <figure><img src="{{ a }}part-body-code.webp" width="640" height="480" loading="lazy" alt="コードの上半身の拡大。正面向きの部品が重なっている"><figcaption>コード</figcaption></figure>
+        <figure><img src="{{ a }}part-body-ai.webp" width="640" height="480" loading="lazy" alt="画像生成AIの上半身の拡大。体が少し横を向き、袖にしわがある"><figcaption>画像生成AI</figcaption></figure>
+        <h3>体と服</h3>
+        <p>コードは、正面を向いた部品の重ね合わせです。体のひねりも、布のしわも出ていません。</p>
+      </div>
+    </div>
+<pre><code>lock([470,120, 640,320, 540,660, 712,940],
+     [610,140, 790,330, 650,640, 806,960], {n:8, tl:90, tw:26})</code></pre>
+    <p class="note">後ろ髪の束ひとつ分の指定です（一部省略）。この調子で、4つの表情まで約25KBのコードになりました。コードの絵は2回描いていて、載せているのは描き直した2回目です。</p>
+  </section>
+
+  <section>
+    <h2>決まるまでに描いた、8人のアイ</h2>
+    <p>画像生成AIに替えても、一度では決まりませんでした。きれいに描けることと、話に合うことは別だったからです。</p>
+    <ol class="cast">
+      <li><div class="pic"><img src="{{ a }}ai-1-code.webp" width="495" height="900" loading="lazy" alt="緑の長い髪に三つ編み、ジャンパースカートのアイ"></div><h3>1　コードだけ</h3><p class="how">SVG</p><p>部品は形になったが、全身が固い。</p></li>
+      <li><div class="pic"><img src="{{ a }}ai-2-playground.webp" width="548" height="900" loading="lazy" alt="黒いくせ毛にベスト姿の、写実寄りのアイ"></div><h3>2　Macの標準機能</h3><p class="how">Image Playground</p><p>手と髪は自然に。写実寄りで、怖い顔は作れなかった。</p></li>
+      <li><div class="pic"><img src="{{ a }}ai-3-office.webp" width="408" height="900" loading="lazy" alt="つやのある塗りの、ベストとスカートのアイ"></div><h3>3　つやのある塗り</h3><p class="how">Animagine XL 4.0（以下同じ）</p><p>手まで描けた。ただ、都会の事務員に見える。</p></li>
+      <li><div class="pic"><img src="{{ a }}ai-4-apron.webp" width="430" height="900" loading="lazy" alt="着物に白い割烹着、下書き風の線のアイ"></div><h3>4　割烹着</h3><p class="how">線を粗く、塗りを平らに</p><p>服と線を変えて、ようやく村の人になった。</p></li>
+      <li><div class="pic"><img src="{{ a }}ai-5-field.webp" width="404" height="900" loading="lazy" alt="藍の上着に手ぬぐい、短い髪のアイ"></div><h3>5　畑の人</h3><p class="how">影をつけて仕上げ</p><p>頼んだ「もんぺ」は描かれなかった。</p></li>
+      <li><div class="pic"><img src="{{ a }}ai-6-teacher.webp" width="447" height="900" loading="lazy" alt="ブラウスに毛糸の上着、まとめ髪のアイ"></div><h3>6　分校の先生</h3><p class="how">影をつけて仕上げ</p><p>整ってはいる。けれど「アニメっぽい」。</p></li>
+      <li><div class="pic"><img src="{{ a }}ai-7-festival.webp" width="422" height="900" loading="lazy" alt="縞の浴衣に黒い長い髪のアイ"></div><h3>7　祭りの夜</h3><p class="how">影をつけて仕上げ</p><p>こちらも、同人ゲームの手ざわりから離れた。</p></li>
+      <li class="pick"><div class="pic"><img src="{{ a }}ai-8-final.webp" width="435" height="900" loading="lazy" alt="藍の浴衣、影のない平らな塗りと下書きのような線のアイ"></div><h3>8　採用</h3><p class="how">影をつける前の一枚</p><p>平らな塗りと、重なった線。これが一番合っていた。</p></li>
+    </ol>
+    <p style="margin-top:2.4rem">8は、7より先にできていた絵です。作業を進めるAIは「のっぺりしている」と判断して、候補から外していました。<strong>それを見つけて選び直したのは、人です。</strong></p>
+    <p>この絵には、偶然も入っています。頼んだのは黒い髪と赤い帯でした。返ってきたのは、わかめのような緑の髪と青い帯です。題名に合うので、そのまま使いました。</p>
+  </section>
+
+  <section>
+    <h2>仕上げでは、コードが役に立った</h2>
+    <p>体、髪、手、服は、画像生成AIが描いた一枚のままです。変わるのは顔だけで、閉じた目や斜線は、コードで線を描き足しています。元の線のくせに合わせて、少し震わせ、二度重ねています。</p>
+    <div class="faces">
+      <figure><img src="{{ a }}face-base.webp" width="560" height="560" loading="lazy" alt="目を開けたふつうの笑顔"><figcaption>画像生成AIの顔のまま</figcaption></figure>
+      <figure><img src="{{ a }}face-joy.webp" width="560" height="560" loading="lazy" alt="目を閉じたにこにこ顔"><figcaption>目と口を描き替える</figcaption></figure>
+      <figure><img src="{{ a }}face-dull.webp" width="560" height="560" loading="lazy" alt="口は笑ったまま、目の光が消えた顔"><figcaption>目の光だけを消す</figcaption></figure>
+      <figure><img src="{{ a }}face-hollow.webp" width="560" height="560" loading="lazy" alt="目が黒い空洞になり、顔に斜線がかかった顔"><figcaption>黒い目と斜線を足す</figcaption></figure>
+    </div>
+    <details class="night"><summary>夜の顔を見る（怖い絵です）</summary><figure><img src="{{ a }}face-night.webp" width="560" height="560" loading="lazy" alt="目を見開き、口を大きく開けて笑う顔"><figcaption>同じ体に、コードで描いた目と口をのせています。</figcaption></figure></details>
+    <p style="margin-top:1.8rem">腕章の「記録」も、コードで入れました。画像生成AIに描かせたのは、無地の腕章までです。最初は活字で入れて浮いて見えたので、布の傾きに合わせた手書き風の字に直しました。</p>
+  </section>
+
+  <section>
+    <h2>役割を分ける</h2>
+    <table>
+      <tr><th scope="row">画像生成AI</th><td>人物の土台。体、髪、手、服、基本の顔</td></tr>
+      <tr><th scope="row">コード</th><td>表情の差し替え、腕章の字、背景からの切り抜き、色合わせ、動き、ゲームのしくみ</td></tr>
+      <tr><th scope="row">人</th><td>方向を決める。違和感を言葉にする。候補から選ぶ。動かして確かめる</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>導入の記録</h2>
+    <table>
+      <tr><th scope="row">使ったMac</th><td>Apple M5、メモリ32GB</td></tr>
+      <tr><th scope="row">画像生成AI</th><td><a href="https://huggingface.co/cagliostrolab/animagine-xl-4.0">Animagine XL 4.0</a>（Opt版、6.94GB）</td></tr>
+      <tr><th scope="row">動かす部品</th><td>Python、PyTorch、diffusersなどで約1GB</td></tr>
+      <tr><th scope="row">描いた枚数</th><td>全身の絵を27枚。採用は1枚</td></tr>
+      <tr><th scope="row">1枚の時間</th><td>約30〜50秒（832×1216）</td></tr>
+      <tr><th scope="row">決まるまで</th><td>ダウンロードが終わってから約50分</td></tr>
+    </table>
+    <p style="margin-top:1.6rem">顔だけを描き直す処理は、最初は1枚に約100秒かかりました。計算の精度を16ビットにそろえ、扱う大きさを1024から768に下げると、約10秒になりました。</p>
+    <details><summary>採用した絵の指示文と設定</summary>
+<pre class="prompt"><code>1girl, solo, original, adult woman, black hair, long straight hair, blunt bangs, large yellow eyes, gentle smile, looking at viewer, indigo yukata, red obi, red armband, holding old book, cowboy shot, light green background, sketch, rough lines, flat color, anime coloring, year 2005, safe</code></pre>
+      <p>20ステップ、指示の強さ5.5、シード33。避けたいもの（つやのある髪、立体的な表現、余分な指など）は、別の欄で指定しました。</p>
+    </details>
+    <p class="note" style="margin-top:1.2rem">1台のMacで1日試した記録です。ほかの環境での速さや出来を約束するものではありません。</p>
+  </section>
+
+  <section>
+    <h2>次に人物を描くなら</h2>
+    <ol class="next">
+      <li><strong>画像生成AIが使えるかを、最初に調べる。</strong>今回は確認が足りず、「使えない」と思い込んでコードで描き始めました。実際には、Macの標準機能も専用のAIも使えました。</li>
+      <li><strong>好みは、言葉より一枚の絵で伝える。</strong>「同人っぽく」では伝わらず、「この絵の感じ」と示したところで決まりました。</li>
+      <li><strong>土台の一枚を決めてから、表情を作る。</strong>体を使い回せるので、顔だけが変わる怖さも出せます。</li>
+      <li><strong>文字は、絵に描かせない。</strong>あとからコードで入れれば、読めて、直せます。</li>
+      <li><strong>作品名、作者名、既存の人物の名前を指示に入れない。</strong>オリジナルの人物として作り、配布元の使用条件も確かめます。</li>
+    </ol>
+  </section>
+
+  <section class="cia-end">
+    <a href="{{ '/games/wakame/' | relative_url }}" style="border:0"><img src="{{ '/assets/works/wakame-no-yureru-koro-ni/poster.webp' | relative_url }}" width="1280" height="720" loading="lazy" alt="夕焼けの村に立つアイと、題名「わかめの揺れる頃に」"></a>
+    <div>
+      <h2>動いているアイに会う</h2>
+      <p>完成したアイは、サウンドノベルに出ています。ブラウザーで遊べて、結末は二つあります。音と怖い絵が出ます。</p>
+      <a class="button button-primary" href="{{ '/games/wakame/' | relative_url }}"><span>Play<small>ゲームで遊ぶ</small></span><span aria-hidden="true">↗</span></a>
+    </div>
+  </section>
+
+  <div class="cia-credit">
+    <p>方向と採用は greenwakame が決め、作業は Claude Code が進めました。人物はすべてオリジナルです。既存作品の絵を、見本として画像生成AIに渡すこともしていません。</p>
+    <p>背景写真（加工して使用）：<a href="https://commons.wikimedia.org/wiki/File:2024-10-26_Shirakawa-go_01.jpg">Shirakawa-go 01</a> © Alexkom000（<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>）、<a href="https://commons.wikimedia.org/wiki/File:Epic_Sunset._(Unsplash).jpg">Epic Sunset</a> by Andre Benz（CC0）</p>
+  </div>
+</article>
+<script>
+(() => { const c = document.getElementById('cmp'), r = c.querySelector('input'); r.addEventListener('input', () => c.style.setProperty('--p', r.value + '%')); c.style.setProperty('--p', r.value + '%'); })();
+</script>
