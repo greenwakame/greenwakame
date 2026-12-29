@@ -102,7 +102,7 @@ def readme():
         i=f'<picture>{s}<img src="{D}{n}.webp" alt="{alt}" width="{w}" align="top" /></picture>'
         return (f'<a name="{name}"></a>' if name else '')+(f'<a href="{url}">{i}</a>' if url else i)
     row=lambda n,items:''.join(pic(f'{n}{i+1}',a,u,f'{100//len(items)}%') for i,(a,u) in enumerate(items))
-    s=[pic('cover','greenwakame。AIと作る、ゲームと映像と記録。最新作はサウンドノベル「わかめの揺れる頃に」。夕焼けの村に、浴衣姿の記録係アイが立っている。「できました」を、確かめる。',G,move=True,name='cover'),
+    s=[pic('cover','greenwakame。AIと作る、ゲームと映像と記録。怪談サウンドノベル「わかめの揺れる頃に」。夕焼けの村に、浴衣姿の記録係アイが立っている。「できました」を、確かめる。',G,move=True,name='cover'),
      row('menu',[('更新履歴','#history'),('作品','#works'),('管理人','#about'),('リンク','#links')]),
      pic('welcome','ようこそ。ここはgreenwakameのページです。この先のゲームは、音が鳴り、怖い絵が出ます。苦手な方は、ここで引き返してください。'),
      row('gate',[('ENTER ゲームをはじめる',G),('引き返す 作品の一覧を見る',L+'works/')]),

@@ -1,0 +1,55 @@
+---
+layout: default
+title: AIと、牧場をひとつ作った。
+permalink: /knowledge/shiokaze/
+lang: ja
+date: 2026-12-30 00:47:00 +0900
+category: Knowledge / Game Design
+kind: knowledge
+format: article
+listed: true
+featured: false
+description: Building a seaside farm game, testing 360 voyages and directing a 45-second animated trailer.
+description_ja: しおかぜ牧場の制作記録。おすすめに頼りきりになった畑をどう変えたか。ポチの走りと、最後のひと口をどう描いたか。
+thumbnail: /assets/works/shiokaze/dash.jpg
+thumbnail_alt: 海沿いの道を郵便かばんを揺らしながら走るパグのポチ
+og_image: /assets/works/shiokaze/dash.jpg
+tags: [Game Design, Codex, LTX-Video]
+---
+{% assign media = '/assets/works/shiokaze/' | relative_url %}
+<style>
+.farm-story{max-width:840px;padding-block:clamp(32px,6vw,88px);line-height:2;line-break:strict}
+.farm-story h1,.farm-story h2{line-height:1.45;letter-spacing:-.03em;text-wrap:balance}
+.farm-story h1{font-size:clamp(34px,5.1vw,60px);margin:22px 0}
+.farm-story h2{margin:2em 0 .8em;font-size:clamp(23px,3vw,32px)}
+.farm-story p{margin:1em 0}
+.farm-story figure{margin:30px 0}
+.farm-story img{width:100%;display:block;border:1px solid var(--line)}
+.farm-story figcaption{color:var(--muted);font-size:14px;margin-top:.6em}
+.farm-story .fragments{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.farm-story nav{display:flex;align-items:center;flex-wrap:wrap;gap:12px 26px;margin-top:40px;border-top:1px solid var(--line);padding-top:28px}
+.farm-story a:not(.button){color:var(--green);text-decoration:underline;text-underline-offset:5px}
+@media(max-width:560px){.farm-story .fragments{grid-template-columns:1fr}}
+</style>
+<article class="page-wrap farm-story" lang="ja">
+<div class="section-kicker"><span class="signal-dot"></span> MAKING OF &nbsp; / &nbsp; しおかぜ牧場</div>
+<h1>AIと、牧場をひとつ作った。</h1>
+<p>昔、mixiで遊んでいた牧場ゲーム。何がそんなに楽しかったのか、もう細かい遊び方は思い出せない。けれど、誰かの畑をちょっとのぞいて、自分の畑に戻る頃には、また野菜が育っている。あの感じを、今のブラウザで遊べる形にしたかった。</p>
+<figure><img src="{{ media }}gameplay.jpg" alt="海辺の六つの畑で、ポチが最初の収穫を案内するゲーム画面"><figcaption>最初の目印は、光っているトマト。収穫すると、そこに次の種をまける。</figcaption></figure>
+<h2>ひと株めは、もう実っている。</h2>
+<p>畑を全部空にすると、最初に種を選んで、まいて、水をやって、育つまで待つことになる。そこで最初の一株は収穫から。すぐに空いた土に赤かぶをまいて、水をやる。「次へ進む」を押すと、その場で成長が見られる。</p>
+<p>画像生成AIで描いた海や畑、作物、動物を画面の中で組み合わせた。絵の中の作物をタップすると、手元のかごの数が変わる。ここは絵と操作を重ねるところ。押せる場所や案内の文字はブラウザ側で作り、細い画面でも読めるようにした。</p>
+<p>ご近所さんは島の住人たち。登録も、遊んでくれる友達を探す手間もいらない。畑とお財布は日本時間の午前0時に新しくなり、撮った写真、図鑑や記念庭園は同じブラウザに残る。</p>
+<h2>便利にするほど、畑が同じになった。</h2>
+<p>島の注文に合う作物をまとめてまけるようにした。ところが、船を何度も出していると、おすすめを選んで、時間を進めて、まとめて収穫するだけで済んでしまう。図鑑に「初」と出すと、今度はその印を追いかける遊びになった。</p>
+<p>そこで、混植した野菜の組み合わせに加えて、その畑で起きた出来事も図鑑の見開きに残すことにした。同じ組み合わせでも、お世話の仕方やご近所への寄り道で、別の場面が見つかる。</p>
+<p>Codexと作った自動テストで畑を12区画に広げ、動物6匹、庭園3か所まで進めた。第42便を終えたところから、6通りの遊び方と5通りの収穫品質で各12便、計360便を比較した。</p>
+<p>新しい組み合わせの印を優先する遊び方では、最初の6便で6組を発見。12便後も記録は24場面中6場面。一方、手で種をまき、ご近所にも出かける経路では24場面すべてがそろった。ここで確かめたのは、選んだ行動によって違う発見があるかどうか。実際に何時間楽しめるかは、遊ぶ人それぞれだ。</p>
+<h2>ポチが走る、たった3秒から。</h2>
+<figure><img loading="lazy" src="{{ media }}dash.jpg" alt="海の見える柵の前を駆けるポチ"><figcaption>ポチの足が地面を離れる一瞬。走り出しから着地まで、足元と影を見比べた。</figcaption></figure>
+<p>初期のPVは、ゲームの絵を順に見せている印象が強かった。そこで、まず郵便かばんを下げたポチが走る3秒を試作した。画像生成AIで映像用の原画を作り、LTX-Videoで動きをつける。足先や葉と手が重なるところは、短く区切って輪郭を確認した。</p>
+<p>もうひとつ気になったのは、最後の「ごちそうさま。」が唐突に聞こえること。誰が、何を食べたのか。畑で育てた赤かぶがうさぎの手に渡り、ひと口かじる。その時間をとると、短い言葉に送り先ができた。</p>
+<figure><div class="fragments"><img loading="lazy" src="{{ media }}rain.jpg" alt="じょうろから水が降り注ぐ双葉"><img loading="lazy" src="{{ media }}bite.jpg" alt="夕暮れの海辺でうさぎが赤かぶをかじる"></div><figcaption>水やりから、ひと口まで。物語の場面はPV用に制作。第10案では音楽を残し、「しゃくっ」の音を調整した。</figcaption></figure>
+<p>完成したのは45秒のPVと15秒のCM。ゲームを開いたらすぐ畑に触れられるよう、映像は作品紹介ページで再生ボタンを押したときにだけ読み込む。<a href="{{ '/works/shiokaze/#trailer' | relative_url }}">45秒の物語を見る</a></p>
+<nav aria-label="関連ページ"><a class="button button-primary" href="https://greenwakame.github.io/shiokaze/">無料で遊ぶ ↗</a><a href="{{ '/works/shiokaze/' | relative_url }}">作品紹介へ</a><a href="https://github.com/greenwakame/shiokaze">コードとテスト ↗</a></nav>
+</article>

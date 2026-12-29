@@ -12,8 +12,8 @@ description: Greenwakame Lab — a growing archive of AI, engineering, experimen
     <p class="hero-eyebrow"><span class="signal-dot" aria-hidden="true"></span> THE CREATIVE SYSTEM IS ONLINE <span class="eyebrow-index">/ 001</span></p>
     <h1 id="hero-title"><span>GREEN</span><span>WAKAME<span class="hero-period">.</span></span><em>LAB</em></h1>
     <div class="hero-bottom">
-      <p>AI <span>×</span> ENGINEERING <span>×</span> EXPERIMENT<br><small lang="ja">サイトや映像、実験の成果を公開しています。</small></p>
-      <div class="hero-links"><a class="button button-primary" href="{{ '/works/' | relative_url }}"><span>Explore works<small lang="ja">作品一覧を見る</small></span><span aria-hidden="true">↗</span></a>{% if featured_work.related_video %}<a class="hero-video-link" href="{{ featured_work.related_video | relative_url }}">Watch the film <span lang="ja">/ 完成映像を見る</span> <span aria-hidden="true">▶</span></a>{% endif %}</div>
+      <p>AI <span>×</span> ENGINEERING <span>×</span> EXPERIMENT<br><small lang="ja">ゲームやサイト、映像、実験の成果を公開しています。</small></p>
+      <div class="hero-links"><a class="button button-primary" href="{{ '/works/' | relative_url }}"><span>Explore works<small lang="ja">作品一覧を見る</small></span><span aria-hidden="true">↗</span></a>{% if featured_work.kind == 'game' %}<a class="hero-video-link" href="{{ featured_work.url | relative_url }}#trailer">Watch the film <span lang="ja">/ PVを見る</span> ▶</a>{% elsif featured_work.related_video %}<a class="hero-video-link" href="{{ featured_work.related_video | relative_url }}">Watch the film <span lang="ja">/ 完成映像を見る</span> <span aria-hidden="true">▶</span></a>{% endif %}</div>
     </div>
   </div>
   <aside class="hero-panel" aria-label="Current quest">
@@ -26,8 +26,13 @@ description: Greenwakame Lab — a growing archive of AI, engineering, experimen
     {% endif %}
     <div class="panel-bottom">
       <span class="panel-label">CURRENT QUEST</span>
+      {% if featured_work.kind == 'game' %}
+      <strong lang="ja">{{ featured_work.title | escape }}</strong>
+      <a href="{{ featured_work.site_url }}">Play / 無料で遊ぶ ↗</a>
+      {% else %}
       <strong>AI-first<br>Rebuild Lab</strong>
       <a href="https://github.com/greenwakame/ai-first-rebuild-lab">View quest <span aria-hidden="true">↗</span></a>
+      {% endif %}
     </div>
   </aside>
 </section>
@@ -53,7 +58,7 @@ description: Greenwakame Lab — a growing archive of AI, engineering, experimen
       <span class="featured-cta">View details <span lang="ja">/ 作品の詳細を見る</span> <span aria-hidden="true">↗</span></span>
     </div>
   </a>
-  {% if featured_work.site_url or featured_work.related_video %}<div class="featured-quicklinks">{% if featured_work.site_url %}<a href="{{ featured_work.site_url }}">Visit site <span lang="ja">/ サイトを開く</span> ↗</a>{% endif %}{% if featured_work.related_video %}<a href="{{ featured_work.related_video | relative_url }}">Watch the film <span lang="ja">/ 完成映像を見る</span> ▶</a>{% endif %}</div>{% endif %}
+  {% if featured_work.site_url or featured_work.related_video %}<div class="featured-quicklinks">{% if featured_work.site_url %}<a href="{{ featured_work.site_url }}">{% if featured_work.kind == 'game' %}Play <span lang="ja">/ 無料で遊ぶ</span>{% else %}Visit site <span lang="ja">/ サイトを開く</span>{% endif %} ↗</a>{% endif %}{% if featured_work.kind == 'game' %}<a href="{{ featured_work.url | relative_url }}#trailer">PVを見る ▶</a><a href="https://github.com/greenwakame/ai-first-rebuild-lab">AI-first Rebuild Lab ↗</a>{% elsif featured_work.related_video %}<a href="{{ featured_work.related_video | relative_url }}">Watch the film <span lang="ja">/ 完成映像を見る</span> ▶</a>{% endif %}</div>{% endif %}
 </section>
 {% endif %}
 

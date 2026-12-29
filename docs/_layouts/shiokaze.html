@@ -1,0 +1,50 @@
+---
+layout: default
+---
+{% assign media = '/assets/works/shiokaze/' | relative_url %}
+<link rel="stylesheet" href="{{ '/assets/css/shiokaze.css' | relative_url }}">
+<article class="page-wrap" lang="ja">
+<section class="intro"><div>
+<div class="section-kicker"><span class="signal-dot"></span> GAME &nbsp; / &nbsp; FARM SIMULATION</div>
+<h1>しおかぜ牧場</h1>
+<p class="lead">海の見える畑で、今日は何を育てよう。<br>トマトを収穫して、ご近所におすそ分け。<br>野菜がそろったら、島へ船を出そう。</p>
+<div class="play"><a class="button button-primary" href="{{ page.site_url }}">無料で遊ぶ <span aria-hidden="true">↗</span></a><a class="tour" href="{{ page.guide }}">牧場ツアーを見る →</a></div>
+<p class="minor">登録不要　／　スマホ・PC対応　／　ブラウザで保存</p>
+</div>
+<div>
+<div class="poster" id="trailer"><video preload="none" playsinline controls poster="{{ page.thumbnail | relative_url }}" aria-label="しおかぜ牧場 15秒CM"></video><button aria-label="15秒CMを再生" hidden><b aria-hidden="true">▶</b></button></div>
+<div class="film-bar"><button aria-pressed="true" data-cut="15">CM 15秒</button><button aria-pressed="false" data-cut="45">PV 45秒</button><small>音楽・効果音あり</small></div>
+<p class="minor" aria-live="polite" id="hint">ポチと赤かぶの物語は映像用の演出です。ゲーム画面は下でご覧いただけます。</p>
+<noscript><a href="{{ media }}trailers/teaser-15.mp4">CMを見る</a> / <a href="{{ media }}trailers/pv-45.mp4">PVを見る</a></noscript>
+</div></section>
+<section class="screens"><div class="section-kicker">GAMEPLAY &nbsp; / &nbsp; ゲーム画面</div>
+<h2>はじまりは、六つの畑。</h2>
+<div class="show"><a href="{{ media }}gameplay.jpg" aria-label="実際のゲーム画面を拡大する"><img loading="lazy" src="{{ media }}gameplay.jpg" alt="赤いポストと海の見える牧場。トマトの畑が光り、パグの案内が出ている"></a>
+<div class="steps">
+<div class="step"><i>01</i><div><strong>光るトマトをひとつ、収穫。</strong><p>空いた畑に赤かぶをまいて、水やりを。「次へ進む」を押せば、待たずに成長を見届けられます。</p></div></div>
+<div class="step"><i>02</i><div><strong>おすそ分けの先に、島からの注文。</strong><p>ご近所さんの畑にも寄ってみよう。注文の野菜を船に積んで届けると、島からお礼の絵はがきが届くことも。</p></div></div>
+<div class="step"><i>03</i><div><strong>夕市を開いて、丘には庭を。</strong><p>畑を広げたら、好きな花を育てて記念庭園へ。お気に入りの景色を写真に残そう。</p></div></div>
+</div></div></section>
+<section class="save"><div><strong>明日も残るもの</strong><p>毎日、日本時間の午前0時に畑と所持コインがリセットされます。<br>図鑑や記念写真、記念庭園は同じブラウザで翌日も楽しめます。</p></div><div class="play"><a class="button button-primary" href="{{ page.site_url }}">無料で遊ぶ ↗</a></div></section>
+<div class="back farm-links"><a href="{{ page.case_url | relative_url }}">制作記録を読む →</a><a href="{{ page.github }}">GitHub ↗</a><a href="{{ '/works/' | relative_url }}">← 作品一覧へ戻る</a></div>
+</article>
+<script>
+const v=document.querySelector('video'),cover=document.querySelector('.poster button'),btns=[...document.querySelectorAll('[data-cut]')]
+const hint=document.getElementById('hint'),note=hint.textContent
+const titles={15:'15秒CM',45:'45秒PV'}
+function select(n){
+ hint.textContent=note;v.pause();v.controls=false;v.removeAttribute('src');v.dataset.file=n===15?'{{ media }}trailers/teaser-15.mp4':'{{ media }}trailers/pv-45.mp4'
+ v.setAttribute('aria-label','しおかぜ牧場 '+titles[n]);v.load();cover.hidden=false
+ cover.setAttribute('aria-label',titles[n]+'を再生')
+ btns.forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.cut===n)))
+}
+function failure(){
+ if(!v.hasAttribute('src'))return
+ cover.hidden=false
+ hint.textContent='動画を再生できませんでした。もう一度再生を押してください。'
+}
+v.addEventListener('error',failure)
+cover.onclick=async()=>{v.src=v.dataset.file;v.controls=true;cover.hidden=true;try{await v.play()}catch(e){if(e.name!=='AbortError')failure()}}
+btns.forEach(b=>b.onclick=()=>select(+b.dataset.cut))
+select(location.hash==='#trailer'?45:15)
+</script>

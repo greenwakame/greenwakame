@@ -1,12 +1,15 @@
 // The words and links of the README. Edit here, then run build.py. (Plain JSON after the "=", because build.py reads it too.)
 const CONTENT={
   "history": [
-    {"date": "2026/12/25", "new": true, "kind": "サウンドノベル", "title": "「わかめの揺れる頃に」", "url": "https://greenwakame.github.io/greenwakame/games/wakame/", "end": "を公開しました"},
-    {"date": "2026/12/25", "new": true, "kind": "事例", "title": "「立ち絵は、画像生成AIへ。」", "url": "https://greenwakame.github.io/greenwakame/knowledge/character-image-ai/", "end": "を公開しました"},
+    {"date": "2026/12/30", "new": true, "kind": "牧場ゲーム", "title": "「しおかぜ牧場」", "url": "https://greenwakame.github.io/shiokaze/", "end": "を公開しました"},
+    {"date": "2026/12/30", "new": true, "kind": "制作記録", "title": "「AIと、牧場をひとつ作った。」", "url": "https://greenwakame.github.io/greenwakame/knowledge/shiokaze/", "end": "を追加しました"},
+    {"date": "2026/12/25", "new": false, "kind": "サウンドノベル", "title": "「わかめの揺れる頃に」", "url": "https://greenwakame.github.io/greenwakame/games/wakame/", "end": "を公開しました"},
+    {"date": "2026/12/25", "new": false, "kind": "事例", "title": "「立ち絵は、画像生成AIへ。」", "url": "https://greenwakame.github.io/greenwakame/knowledge/character-image-ai/", "end": "を公開しました"},
     {"date": "2026/12/21", "new": false, "kind": "", "title": "「地獄のMac大そうじ」", "url": "https://greenwakame.github.io/greenwakame/works/mac-cleanup/", "end": "を公開しました"},
     {"date": "2026/10/12", "new": false, "kind": "", "title": "Greenwakame Playground", "url": "https://greenwakame.github.io/greenwakame-playground/", "end": "を追加しました"}
   ],
   "works": [
+    {"banner": "farm", "title": "しおかぜ牧場", "url": "https://greenwakame.github.io/greenwakame/works/shiokaze/", "text": "パグのポチと育てる、海辺の牧場ゲーム。PVも公開中"},
     {"banner": "case", "title": "立ち絵は、画像生成AIへ。", "url": "https://greenwakame.github.io/greenwakame/knowledge/character-image-ai/", "text": "ゲームの人物を、コードと画像生成AIで描き比べた記録"},
     {"banner": "rebuild", "title": "AI-first Rebuild Lab", "url": "https://greenwakame.github.io/ai-first-rebuild-lab/", "text": "古い業務システムを、AIと一から建て直す"},
     {"banner": "hyper", "title": "HyperFrames Lab", "url": "https://greenwakame.github.io/hyperframes-lab/", "text": "AIと作った映像と、その作り方の記録"},
