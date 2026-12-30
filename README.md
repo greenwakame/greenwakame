@@ -7,7 +7,7 @@
 <picture><source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="./assets/readme/phone-line1-still.webp" /><source media="(max-width: 600px)" srcset="./assets/readme/phone-line1.webp" /><source media="(prefers-reduced-motion: reduce)" srcset="./assets/readme/line1-still.webp" /><img src="./assets/readme/line1.webp" alt="" width="100%" align="top" /></picture>
 <a name="history"></a><picture><source media="(max-width: 600px)" srcset="./assets/readme/phone-history.webp" /><img src="./assets/readme/history.webp" alt="更新履歴" width="100%" align="top" /></picture>
 <a href="https://greenwakame.github.io/shiokaze/"><picture><source media="(max-width: 600px)" srcset="./assets/readme/phone-history1.webp" /><img src="./assets/readme/history1.webp" alt="2026/12/30 牧場ゲーム「しおかぜ牧場」を公開しました" width="100%" align="top" /></picture></a>
-<a href="https://greenwakame.github.io/greenwakame/knowledge/shiokaze/"><picture><source media="(max-width: 600px)" srcset="./assets/readme/phone-history2.webp" /><img src="./assets/readme/history2.webp" alt="2026/12/30 開発ノート『「おすすめ」を押すだけの種まきをどう変えたか』を追加" width="100%" align="top" /></picture></a>
+<a href="https://greenwakame.github.io/greenwakame/knowledge/shiokaze/"><picture><source media="(max-width: 600px)" srcset="./assets/readme/phone-history2.webp" /><img src="./assets/readme/history2.webp" alt="2026/12/30 開発ノート『豚にブラシをかけたら、図鑑に「泥んこ遊び」が増えた』" width="100%" align="top" /></picture></a>
 <a href="https://greenwakame.github.io/greenwakame/games/wakame/"><picture><source media="(max-width: 600px)" srcset="./assets/readme/phone-history3.webp" /><img src="./assets/readme/history3.webp" alt="2026/12/25 サウンドノベル「わかめの揺れる頃に」を公開しました" width="100%" align="top" /></picture></a>
 <a href="https://greenwakame.github.io/greenwakame/knowledge/character-image-ai/"><picture><source media="(max-width: 600px)" srcset="./assets/readme/phone-history4.webp" /><img src="./assets/readme/history4.webp" alt="2026/12/25 事例「立ち絵は、画像生成AIへ。」を公開しました" width="100%" align="top" /></picture></a>
 <a href="https://greenwakame.github.io/greenwakame/works/mac-cleanup/"><picture><source media="(max-width: 600px)" srcset="./assets/readme/phone-history5.webp" /><img src="./assets/readme/history5.webp" alt="2026/12/21 「地獄のMac大そうじ」を公開しました" width="100%" align="top" /></picture></a>
@@ -33,7 +33,7 @@
 <h3>更新履歴</h3>
 <ul>
 <li>2026/12/30 牧場ゲーム<a href="https://greenwakame.github.io/shiokaze/">「しおかぜ牧場」</a>を公開しました</li>
-<li>2026/12/30 開発ノート<a href="https://greenwakame.github.io/greenwakame/knowledge/shiokaze/">『「おすすめ」を押すだけの種まきをどう変えたか』</a>を追加</li>
+<li>2026/12/30 開発ノート<a href="https://greenwakame.github.io/greenwakame/knowledge/shiokaze/">『豚にブラシをかけたら、図鑑に「泥んこ遊び」が増えた』</a></li>
 <li>2026/12/25 サウンドノベル<a href="https://greenwakame.github.io/greenwakame/games/wakame/">「わかめの揺れる頃に」</a>を公開しました</li>
 <li>2026/12/25 事例<a href="https://greenwakame.github.io/greenwakame/knowledge/character-image-ai/">「立ち絵は、画像生成AIへ。」</a>を公開しました</li>
 <li>2026/12/21 <a href="https://greenwakame.github.io/greenwakame/works/mac-cleanup/">「地獄のMac大そうじ」</a>を公開しました</li>
