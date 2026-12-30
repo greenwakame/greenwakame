@@ -31,3 +31,10 @@ h2{font-size:clamp(26px,3.3vw,44px);margin:14px 0 28px;line-height:1.4;letter-sp
 @media(max-width:950px){.intro{grid-template-columns:1fr;gap:24px;padding:32px 0}.lead{max-width:none}.show,.save{grid-template-columns:1fr;gap:30px}.steps{gap:18px}.play{gap:14px;margin:18px 0 10px}.screens{padding:30px 0}.intro h1{margin:14px 0}.play .button{min-width:0;padding-inline:16px;gap:12px;font-size:16px}.film-bar button{padding-inline:10px}.step{grid-template-columns:30px 1fr}.film-bar small{margin:0}.save .play .button{width:100%}}
 @media(max-width:360px){.brand-name{display:none}.play{gap:8px}.play .button{padding-inline:10px}.tour{font-size:13px}}
 .farm-links{display:flex;gap:12px 26px;flex-wrap:wrap}.farm-links a{text-decoration:underline;text-underline-offset:5px}#trailer{scroll-margin-top:20px}
+.farm-links a:first-child{line-height:1.9;text-wrap:balance}
+.farm-links a:first-child span:first-child::after{content:"｜"}
+@media(max-width:760px){
+  .farm-links a:first-child{width:100%}
+  .farm-links a:first-child span:first-child{display:block;color:var(--text);font-weight:700}
+  .farm-links a:first-child span:first-child::after{content:none}
+}

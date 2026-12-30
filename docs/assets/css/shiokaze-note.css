@@ -1,0 +1,91 @@
+.essay{max-width:1160px;width:calc(100% - 88px);margin:auto;line-break:strict;font-family:"Hiragino Kaku Gothic ProN","Yu Gothic Medium","Noto Sans JP",sans-serif;letter-spacing:.025em;line-height:2;color:#e4efea}
+.essay p,.essay figure,.essay h1,.essay h2{margin:0}
+.mast{display:grid;grid-template-columns:1.28fr 1fr;gap:7%;align-items:center;border-bottom:1px solid var(--line);padding:clamp(42px,6.5vw,90px) 0}
+.kicker,.num{font-weight:bold;line-height:1.7;font-size:14px;letter-spacing:.1em;color:#87e1b9}
+.kicker span{color:#7a968f;margin:0 .85em}
+.kicker a:hover,.shot-links a:hover,.endlinks a:last-child:hover{text-decoration:underline;text-underline-offset:5px}
+.essay h1,.essay h2{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-weight:700;color:#faf7e7;letter-spacing:.01em}
+.essay h1{font-size:clamp(36px,4.45vw,58px);line-height:1.39;margin:22px 0 24px}
+.essay h1 span{display:block}
+.essay h1 span:first-child{margin-left:-.48em}
+.deck{font-size:clamp(16px,1.35vw,18px);max-width:30em}
+.essay .deck+.deck{margin-top:.8em}
+.essay .hero-art{padding:12px 12px 0;background:#f7f0d7;color:#263e31;transform:rotate(2.4deg);box-shadow:0 24px 50px #0006,0 0 95px #59966d19;position:relative;width:95%;justify-self:center;border-radius:4px}
+.hero-art:after{position:absolute;content:"";width:31%;height:6.5%;left:34%;top:-2%;background:#e6d5a8ca;transform:rotate(-7deg)}
+.rabbit{background:url(../works/shiokaze/fieldbook.webp) no-repeat 0 100%/300% 200%;aspect-ratio:1}
+.hero-art figcaption{font-size:14px;padding:10px 1px 12px;text-align:center;line-height:1.65;font-weight:bold;letter-spacing:.08em}
+.chapter{max-width:710px;margin:0 auto;padding:clamp(52px,6vw,85px) 0;font-size:18px}
+.essay h2{margin:.38em 0 .65em;font-size:clamp(25px,2.55vw,34px);line-height:1.55;text-wrap:balance}
+.essay p+p{margin-top:1.2em}
+.essay strong{color:#fff0bc;font-weight:600}
+.switcher{border-block:1px solid var(--line);padding:56px 0 32px;background:radial-gradient(ellipse at center,#21382355,transparent 70%)}
+.example{display:grid;align-items:center;grid-template-columns:1fr 1.9fr 1fr;gap:4%;font-size:17px}
+.example figure img{height:auto;width:100%;border-radius:14px}
+.example h2{font-size:clamp(25px,2.3vw,30px)}
+.example a{cursor:zoom-in}
+.shot-links{display:flex;justify-content:space-between;gap:12px;color:#98cbbd;font-size:14px;margin-top:18px}
+.essay .chart{margin:34px 0;padding:26px 32px;background:#112429;border:1px solid #33504d;border-radius:8px;font-size:16px}
+.chart figcaption{font-weight:700;font-size:18px;line-height:1.6}
+.chart small{color:#adc6be;font-weight:400}
+.controls:not([hidden]){display:flex;gap:8px;margin:18px 0 24px}
+.controls button{color:#dcf2ed;border-radius:5px;border:1px solid #55756d;background:none;cursor:pointer;min-height:44px;padding:0 18px}
+.controls button[aria-pressed=true]{background:#9af8c9;color:#102322;border-color:#9af8c9;font-weight:700}
+.row{margin-top:20px}
+.row>div:first-child{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:15px;line-height:1.65}
+.row b{font:650 26px var(--font-mono);color:#ffdd9f;white-space:nowrap}
+.row span{font:500 14px var(--font-body)}
+.care b{color:#9af8c9}
+.rail{background:#30474a;height:20px;margin-top:8px;position:relative}
+.rail i{display:block;height:100%;background:#ffdd9f}
+.care i{background:#9af8c9}
+.rail:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent calc(100% - 2px),#112429 0) 0 0/calc(100% / 24) 100%}
+.essay #diff{margin-top:20px;color:#b9dad0;line-height:1.7;font-size:15px}
+.essay details{margin-top:36px;font-size:15px;border-block:1px solid var(--line);padding:0;color:#c5d8d2}
+.essay details[open]{padding-bottom:22px}
+.essay summary{padding:16px 0;color:#8beabb;font-weight:bold;cursor:pointer;font-size:16px}
+.essay details a{display:inline-block;margin-top:1em;text-decoration:underline;text-underline-offset:4px}
+.essay table{border-collapse:collapse;width:100%;margin:20px 0;font-size:14px;line-height:1.6}
+.essay td,.essay th{border-bottom:1px solid var(--line);padding:10px 4px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.essay td:first-child,.essay th:first-child{text-align:left;white-space:normal}
+.endlinks{padding-bottom:70px;display:flex;gap:30px;align-items:center;justify-content:center;flex-wrap:wrap;font-size:15px}
+.endlinks a:first-child{font:700 16px var(--font-body)}
+@media(max-width:1000px){
+.essay{width:calc(100% - 56px)}
+.example{grid-template-columns:1fr 1fr;max-width:640px;margin:auto;gap:20px}
+.example>div{grid-row:1;grid-column:1/-1;margin-bottom:8px}
+.example figure{max-width:245px;justify-self:center}
+.shot-links{max-width:540px;margin-inline:auto}
+.mast{gap:4%}
+}
+@media(max-width:760px){
+.essay{width:calc(100% - 40px)}
+.mast{display:flex;flex-direction:column;gap:34px;align-items:stretch;padding:32px 0 44px}
+.essay h1{font-size:clamp(27px,8.45vw,44px);margin:13px 0 18px}
+.essay .hero-art{width:min(78%,320px);padding:8px 8px 0}
+.hero-art figcaption{font-size:12px;padding:8px 0}
+.example,.chapter{font-size:16px}
+.num,.kicker{font-size:13px}
+.essay h2{text-wrap:pretty;font-size:clamp(22px,6.2vw,30px)}
+.switcher{padding:42px 0 20px}
+.essay .chart{padding:20px 16px;margin-inline:-4px}
+.controls button{flex:1;padding:0 6px;font-size:14px}
+.chart figcaption{font-size:16px}
+.row>div:first-child{font-size:14px}
+.endlinks{gap:20px}
+.shot-links{font-size:12px}
+.example{gap:12px}
+.example figure img{border-radius:7px}
+.chapter{padding:44px 0}
+.deck{max-width:none}
+.essay summary{font-size:14px}
+.essay table{font-size:13px}
+.essay td,.essay th{padding:9px 3px}
+}
+@media(max-width:760px){
+.essay .hero-art{align-self:center}
+.essay .deck+.deck{margin-top:.6em}
+}
+@media(max-width:380px){
+.shot-links{font-size:11.5px;gap:6px}
+.essay .controls button{padding:0 2px}
+}
