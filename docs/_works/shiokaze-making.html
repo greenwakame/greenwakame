@@ -1,6 +1,6 @@
 ---
 layout: default
-title: 「おすすめ」を押すだけの種まきをどう変えたか｜しおかぜ牧場
+title: 豚にブラシをかけたら、図鑑に「泥んこ遊び」が増えた｜しおかぜ牧場
 permalink: /knowledge/shiokaze/
 lang: ja
 date: 2026-12-30 00:47:00 +0900
@@ -9,10 +9,10 @@ kind: knowledge
 format: article
 listed: false
 featured: false
-description: 赤かぶととうもろこしをもう一度育てると、図鑑に何が残る？ しおかぜ牧場で、種の選び方とお世話の違いを比べました。
-thumbnail: /assets/works/shiokaze/note-og.jpg
-thumbnail_alt: 赤かぶに鼻を寄せる白いうさぎと、しおかぜ牧場の開発ノートの題名
-og_image: /assets/works/shiokaze/note-og.jpg
+description: しおかぜ牧場で、どちらも「子ぶたの散歩」を選んだ７便目。収穫前に豚にブラシをかけたほうだけ、図鑑の絵が１枚増えました。
+thumbnail: /assets/works/shiokaze/pig-note-og.jpg
+thumbnail_alt: 畑の泥の中で遊ぶ子ぶたと、しおかぜ牧場の開発ノートの題名
+og_image: /assets/works/shiokaze/pig-note-og.jpg
 tags: [Game Design, Codex, Playwright]
 ---
 {% assign media = '/assets/works/shiokaze/' | relative_url %}
@@ -21,64 +21,80 @@ tags: [Game Design, Codex, Playwright]
 <header class="mast">
   <div class="opening">
     <div class="kicker"><a href="{{ '/works/shiokaze/' | relative_url }}">しおかぜ牧場</a><span>／</span>ゲームデザイン</div>
-    <h1><span>「おすすめ」を</span><span>押すだけの種まきを</span><span>どう変えたか</span></h1>
-    <p class="deck">『しおかぜ牧場』は、育てた野菜を船で島に届けるゲームです。畑を12区画まで広げても、島の注文に合わせて一度に種をまけます。</p>
-    <p class="deck">便利な機能のはずが、何度か船を出すうちに「今日は何を育てよう」と考える時間までなくなっていました。</p>
+    <h1><span>豚にブラシを</span><span>かけたら、図鑑に</span><span>「泥んこ遊び」が増えた</span></h1>
+    <p class="deck">『しおかぜ牧場』で島へ船を12回出す間に、図鑑の絵が何枚集まるかを自動テストで比べてみました。最初に差がついたのは７便目です。</p>
+    <p class="deck">どちらの手順でも「おすすめの混植」で「子ぶたの散歩」を選びました。片方はそのまま収穫。もう片方は収穫の前に放牧場に寄って、豚にブラシをかけました。</p>
+    <p class="deck">図鑑の絵が６枚から７枚に増えたのはブラシをかけたほうです。増えた絵の名前は「泥んこ遊び」。</p>
+    <p class="deck">せっかくブラシをかけたのに。</p>
   </div>
   <figure class="hero-art">
-    <div class="rabbit" role="img" aria-label="赤かぶに鼻を寄せる白いうさぎ。後ろにはとうもろこし畑"></div>
-    <figcaption>図鑑「畑まで続く足跡」</figcaption>
+    <div class="pig" role="img" aria-label="赤かぶ畑で、笑いながら泥まみれになっている子ぶた"></div>
+    <figcaption>図鑑「泥んこ遊び」</figcaption>
   </figure>
 </header>
 <section class="chapter">
   <p class="num">01　種まきの画面</p>
-  <h2>「初」の印を探すだけになった</h2>
-  <p>ゲームの後半、３つの庭園が完成すると「庭びらき」が始まります。決まった２種類の作物を一緒に育てると、庭にやって来た動物たちの姿が図鑑に残ります。</p>
-  <p>最初は「おすすめの混植」の画面で、まだ試していない組み合わせに「初」と表示していました。図鑑を埋めるには、この印を探して種をまき、早送りして、まとめて収穫すればいい。これでは毎回、やることが同じです。</p>
-  <p>そこで、最初の画面に「放牧場の豚をブラッシング」「いちごに白い蝶を使い、真珠いちごを育てる」といった、<strong>種をまいた後の楽しみ方</strong>を添えました。「初」の印は、必要なときに「図鑑の進み具合を見る」を押せば確認できます。</p>
+  <h2>「初」がついていた頃</h2>
+    <p>ゲームの後半で３つの庭園を完成させると、畑に植えた作物の組み合わせによって、庭に動物が遊びに来ます。「子ぶたの散歩」もそのひとつです。</p>
+    <p>以前はまだ試していない組み合わせの横に「初」と出していました。図鑑を埋めるなら、まず「初」を探します。種をまいて、水をやって、早送りして、まとめて収穫。次もまた「初」を探します。</p>
+    <p>これだと、豚が来るかうさぎが来るか、読まなくても選べてしまいます。</p>
+    <p>そこで「初」と「＋1組」は「図鑑の進み具合を見る」を押したときに出すようにしました。今は「子ぶたの散歩」の下に「放牧場の豚をブラッシング」と書いてあります。</p>
 </section>
 <section class="switcher" aria-label="ゲーム画面の例">
  <div class="example">
    <figure><a href="{{ media }}duet-mix.png" aria-label="おすすめの混植の画面を拡大"><img loading="lazy" src="{{ media }}duet-mix.png" width="390" height="844" alt="おすすめの混植。子ぶたの散歩には放牧場の豚をブラッシングとある"></a></figure>
    <div>
     <p class="num">02　図鑑の見開き</p>
-    <h2>同じ種を、もう一度まく理由</h2>
-    <p>たとえば、赤かぶととうもろこし。両方に水をやって収穫すると、図鑑に「親子うさぎ」が載ります。</p>
-    <p>もう一度この２株を育てます。今度は赤かぶを先に抜き、とうもろこしが実るのを待つ間に、放牧場のうさぎにごはんをあげます。とうもろこしを収穫すると、図鑑に<strong>「畑まで続く足跡」</strong>という絵が加わります。</p>
-    <p>同じ組み合わせに用意した絵は４枚。「出会い」「お返し」「畑の暮らし」「贈り物」です。１枚目を見た後にも、同じ種を選ぶ理由が残ります。</p>
+    <h2>赤かぶだけ先に抜く</h2>
+    <p>うさぎの場合は少し手順が違います。</p>
+    <p>赤かぶととうもろこしを一緒に育てて、両方に水をやると、最初の収穫で図鑑に「親子うさぎ」が載ります。</p>
+    <p>もう一度同じ２株を育てます。両方とも実っていたら、いつもどおり「まとめて収穫」を押したくなるところです。</p>
+    <p>ここで赤かぶだけ抜いて、放牧場のうさぎに１個あげます。それからとうもろこしを収穫すると、図鑑に「畑まで続く足跡」が加わります。</p>
    </div>
    <figure><a href="{{ media }}duet-spread.png" aria-label="親子うさぎの図鑑を拡大"><img loading="lazy" src="{{ media }}duet-spread.png" width="390" height="844" alt="親子うさぎの見開き図鑑。出会い、お返し、畑の暮らし、贈り物の４場面がそろっている"></a></figure>
  </div>
- <div class="shot-links"><a href="{{ media }}duet-mix.png">種まきの画面を拡大 ↗</a><a href="{{ media }}duet-spread.png">図鑑を拡大 ↗</a></div>
+ <div class="shot-links"><a href="{{ media }}duet-mix.png">種まきの画面を拡大 ↗</a><a href="{{ media }}duet-spread.png">図鑑で「畑まで続く足跡」を見る ↗</a></div>
 </section>
 <section class="chapter results">
   <p class="num">03　プレイの比較</p>
-  <h2>同じ６組から、何場面見つかるか</h2>
-  <p>同じセーブデータから始めて、遊び方を変えながら船を12回ずつ出す自動テストを行いました。未発見の組み合わせを優先する場合と、一度育てた組み合わせでお世話を変え、庭で催しも開く場合です。どちらも最初の６便で６組すべてに出会えました。</p>
+  <h2>７便目から先</h2>
+    <p>どちらの遊び方でも最初の６便で６組がそろいました。「初」のついた組を優先したほうは、そこから船をあと６回出しても絵は６枚のままです。豚にブラシをかけたり、うさぎにごはんをあげたり、庭で催しも開いたほうは12枚になりました。</p>
   <figure class="chart">
-    <figcaption>図鑑に記録した場面の数 <small>全24場面</small></figcaption>
-    <div class="controls" hidden role="group" aria-label="出航回数を選ぶ"><button type="button" data-at="6" aria-pressed="false">６便目</button><button type="button" data-at="9" aria-pressed="false">９便目</button><button type="button" data-at="12" aria-pressed="true">12便目</button></div>
+    <figcaption>図鑑に集まった絵 <small>全24枚</small></figcaption>
+    <div class="controls" hidden role="group" aria-label="出航回数を選ぶ">
+      <button type="button" data-at="6" data-counts="6,6" aria-pressed="false">６便目</button>
+      <button type="button" data-at="7" data-counts="6,7" aria-pressed="true">７便目</button>
+      <button type="button" data-at="9" data-counts="6,9" aria-pressed="false">９便目</button>
+      <button type="button" data-at="12" data-counts="6,12" aria-pressed="false">12便目</button>
+    </div>
     <div aria-live="polite" aria-atomic="true">
-     <div class="row" data-steps="6,6,6"><div>未発見の組み合わせを優先 <b>6<span> 場面</span></b></div><div class="rail" aria-hidden="true"><i style="width:25%"></i></div></div>
-     <div class="row care" data-steps="6,9,12"><div>お世話を変え、催しを開く <b>12<span> 場面</span></b></div><div class="rail" aria-hidden="true"><i style="width:50%"></i></div></div>
-     <p id="diff">12便目。２つの遊び方で６場面の差がつきました。</p>
+      <div class="row">
+        <div>「初」のついた組を優先 <b>6<span> 枚</span></b></div>
+        <div class="rail" aria-hidden="true"><i style="width:25%"></i></div>
+      </div>
+      <div class="row care">
+        <div>お世話を変え、催しを開く <b>12<span> 枚</span></b></div>
+        <div class="rail" aria-hidden="true"><i style="width:50%"></i></div>
+      </div>
+      <p id="diff">12便目。図鑑の絵は６枚と12枚で、６枚の差がつきました。</p>
     </div>
   </figure>
-  <p>未発見の組を優先すると、12便目でも図鑑は６場面のまま。お世話を変えて催しも開くと、12場面まで増えました。操作も233回から277回に増えています。</p>
-  <p>もしも図鑑を埋めるために、毎回12区画の種を選び直す必要があったら、今度はそれが面倒になります。だから「おすすめ」は残しました。<strong>種まきは一度で済ませて、うさぎに会いに行くかどうかは、その日に決められます。</strong></p>
+  <p>ただ、12便分の操作を数えると、前者が233回、後者が277回。絵が６枚増えたほうが44回多く操作しています。催しの分も入っているので、44回が全部、動物の世話にかかったわけではありません。</p>
+    <p>畑は最大で12区画。これで種まで毎回ひとつずつ選び直すのは、さすがに面倒です。「おすすめ」で一度にまける機能は残しました。</p>
   <details><summary>自動テストの条件と結果を見る</summary>
-    <p>公開版 v1.0.1 で３か所の記念庭園が完成した第42便の直後から、第43〜54便を比較しました。グラフの１便目は第43便です。図鑑は６組に４場面ずつ、合計24場面です。</p>
-    <p>Codexで作成したテストをPlaywrightとChromeで実行しました。６通りの遊び方を、収穫品質の抽選を変えた５条件で各12便ずつ試しています。下表は12便目の結果です。各行の場面数は５条件で一致しました。</p>
-    <table aria-label="12便目の図鑑の場面数と12便分の操作数"><thead><tr><th scope="col">遊び方</th><th scope="col">場面数</th><th scope="col">操作数</th></tr></thead>
+    <p>しおかぜ牧場 v1.0.1 で、３か所の記念庭園が完成した第42便の直後にセーブしました。毎回そこから始めたので、グラフの７便目は通算第49便です。</p>
+    <p>図鑑には６組の作物ごとに「出会い」「お返し」「畑の暮らし」「贈り物」の４枚があり、全部で24枚です。</p>
+    <p>Codexで作った自動テストをPlaywrightとChromeで実行しました。収穫した作物の品質を決める抽選の条件を５通りに変え、下の６通りの遊び方でそれぞれ12便ずつ試しました。どの遊び方でも、12便目に集まった絵の枚数は５条件で一致しました。</p>
+    <table aria-label="12便目の図鑑の絵の枚数と12便分の操作数"><thead><tr><th scope="col">遊び方</th><th scope="col">枚数</th><th scope="col">操作数</th></tr></thead>
     <tbody>
     <tr><td>注文分だけ育てる</td><td>4</td><td>144〜147</td></tr>
     <tr><td>提案をそのまま使う</td><td>4</td><td>221</td></tr>
     <tr><td>住人の提案を上から選び、催しを開く</td><td>5</td><td>236</td></tr>
-    <tr><td>未発見の組み合わせを優先する</td><td>6</td><td>233</td></tr>
+    <tr><td>「初」のついた組を優先する</td><td>6</td><td>233</td></tr>
     <tr><td>催しの種類を優先する</td><td>6</td><td>243</td></tr>
     <tr><td>お世話を変え、催しを開く</td><td>12</td><td>277</td></tr>
     </tbody></table>
-    <p>選んだ組み合わせや催しの有無も異なります。ここで比べたのは各手順で記録できる場面数と操作数です。プレイヤーの満足度や継続時間は測っていません。</p>
+    <p>手順によって選んだ作物や催しの有無も違います。プレイヤーの満足度や継続時間は測っていません。</p>
     <a href="https://github.com/greenwakame/shiokaze/blob/v1.0.1/tests/evening.cjs#L309-L342">テストのコードを読む ↗</a>
   </details>
 </section>
@@ -89,24 +105,25 @@ tags: [Game Design, Codex, Playwright]
   const chart = document.querySelector('.essay .chart');
   const controls = chart.querySelector('.controls');
   const buttons = controls.querySelectorAll('button');
-  const rows = chart.querySelectorAll('[data-steps]');
+  const rows = chart.querySelectorAll('.row');
   const total = 24;
 
-  buttons.forEach((button, index) => {
-    button.addEventListener('click', () => {
-      buttons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
-      const counts = Array.from(rows, row => {
-        const count = Number(row.dataset.steps.split(',')[index]);
-        row.querySelector('b').firstChild.nodeValue = count;
-        row.querySelector('i').style.width = (count / total * 100) + '%';
-        return count;
-      });
-      const difference = counts[1] - counts[0];
-      chart.querySelector('#diff').textContent = button.textContent + '。' + (difference
-        ? '２つの遊び方で' + difference + '場面の差がつきました。'
-        : 'どちらも６組すべてに出会いました。');
+  function show(button) {
+    buttons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+    const counts = button.dataset.counts.split(',').map(Number);
+    rows.forEach((row, index) => {
+      row.querySelector('b').firstChild.nodeValue = counts[index];
+      row.querySelector('i').style.width = (counts[index] / total * 100) + '%';
     });
-  });
+    const difference = counts[1] - counts[0];
+    let note = difference + '枚の差がつきました。';
+    if (button.dataset.at === '6') note = 'どちらも６組がそろい、絵は６枚ずつです。';
+    if (button.dataset.at === '7') note = '豚にブラシをかけたほうに「泥んこ遊び」が加わり、初めて１枚差がつきました。';
+    chart.querySelector('#diff').textContent = button.textContent + '。' + note;
+  }
+
+  buttons.forEach(button => button.addEventListener('click', () => show(button)));
+  show(controls.querySelector('[aria-pressed="true"]'));
   controls.hidden = false;
 })();
 </script>

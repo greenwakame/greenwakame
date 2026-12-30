@@ -2,7 +2,7 @@
 const CONTENT={
   "history": [
     {"date": "2026/12/30", "new": true, "kind": "牧場ゲーム", "title": "「しおかぜ牧場」", "url": "https://greenwakame.github.io/shiokaze/", "end": "を公開しました"},
-    {"date": "2026/12/30", "new": true, "kind": "開発ノート", "title": "『「おすすめ」を押すだけの種まきをどう変えたか』", "url": "https://greenwakame.github.io/greenwakame/knowledge/shiokaze/", "end": "を追加"},
+    {"date": "2026/12/30", "new": true, "kind": "開発ノート", "title": "『豚にブラシをかけたら、図鑑に「泥んこ遊び」が増えた』", "url": "https://greenwakame.github.io/greenwakame/knowledge/shiokaze/", "end": ""},
     {"date": "2026/12/25", "new": false, "kind": "サウンドノベル", "title": "「わかめの揺れる頃に」", "url": "https://greenwakame.github.io/greenwakame/games/wakame/", "end": "を公開しました"},
     {"date": "2026/12/25", "new": false, "kind": "事例", "title": "「立ち絵は、画像生成AIへ。」", "url": "https://greenwakame.github.io/greenwakame/knowledge/character-image-ai/", "end": "を公開しました"},
     {"date": "2026/12/21", "new": false, "kind": "", "title": "「地獄のMac大そうじ」", "url": "https://greenwakame.github.io/greenwakame/works/mac-cleanup/", "end": "を公開しました"},
